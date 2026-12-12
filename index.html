@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대한이의 항해일지 · 2028 진로진학 상담보고서</title>
+<meta name="description" content="윤대한 학생 맞춤 진로·진학 상담보고서 (2028학년도 대입, 학생·학부모용)">
+
+
+
+<style>
+:root{
+  --paper:#F3EEE3; --paper2:#E9E1CF; --card:#FBF8F1; --line:#D6CBB4;
+  --ink:#0F2A3D; --ink2:#3B5264; --mute:#6B7A86;
+  --buoy:#E4572E; --buoy-l:#FBE3D9; --kelp:#2E7D67; --kelp-l:#DCEFE7;
+  --amber:#C98E12; --amber-l:#F7EBCB; --sea:#2A6F97; --sea-l:#DCEAF3;
+  --serif:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Pretendard","Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.72;word-break:keep-all;
+  background-image:radial-gradient(circle at 1px 1px,rgba(15,42,61,.07) 1px,transparent 0);background-size:22px 22px}
+a{color:var(--sea)}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.5px;line-height:1.3}
+h2{font-size:clamp(24px,4.6vw,36px)}
+h3{font-size:clamp(18px,3vw,22px);margin:6px 0 10px}
+p+p{margin-top:.6em}
+.mute{color:var(--mute)} .small{font-size:14px}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid currentColor;line-height:1.6;white-space:nowrap}
+.t-buoy{color:var(--buoy)} .t-kelp{color:var(--kelp)} .t-amber{color:var(--amber)} .t-sea{color:var(--sea)} .t-ink{color:var(--ink2)}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+.src b{color:var(--ink2)}
+
+/* NAV */
+.topnav{position:sticky;top:0;z-index:50;background:rgba(243,238,227,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;align-items:center;gap:12px;height:54px}
+.brand{font-family:var(--serif);font-weight:900;font-size:16px;white-space:nowrap}
+.brand i{font-style:normal;color:var(--buoy)}
+.navscroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.navscroll::-webkit-scrollbar{display:none}
+.navscroll a{flex:none;text-decoration:none;color:var(--ink2);font-size:14px;font-weight:600;padding:6px 10px;border-radius:999px}
+.navscroll a.on{background:var(--ink);color:#fff}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--buoy);width:0}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;border-bottom:2px solid var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding-top:40px;padding-bottom:30px}
+.kicker{font-size:13px;font-weight:800;letter-spacing:2px;color:var(--buoy)}
+.hero h1{font-size:clamp(40px,8.2vw,84px);font-weight:900;line-height:1.05;margin:10px 0 14px}
+.hero h1 em{font-style:normal;color:var(--sea);display:block}
+.hero .lead{font-size:clamp(16px,2.4vw,19px);color:var(--ink2);max-width:34em}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:22px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.hero-stats div{padding:12px 10px;border-right:1px dashed var(--line)}
+.hero-stats div:last-child{border-right:none}
+.hero-stats b{display:block;font-family:var(--serif);font-size:clamp(26px,5vw,38px);font-weight:900;line-height:1.1}
+.hero-stats span{font-size:12.5px;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{border:2px solid var(--ink);background:var(--ink);color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:var(--r);text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:46px}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+.hero-art svg{width:100%;height:auto;display:block}
+.fade{opacity:0;transform:translateY(10px);animation:up .6s ease forwards}
+.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}.d4{animation-delay:.38s}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-1deg)}}
+.boat{animation:bob 4s ease-in-out infinite;transform-origin:center}
+@keyframes swim{from{transform:translateX(0)}to{transform:translateX(-14px)}}
+.fish1{animation:swim 3s ease-in-out infinite alternate}
+.fish2{animation:swim 4.5s ease-in-out infinite alternate-reverse}
+
+/* SECTIONS */
+section.blk{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:end;margin-bottom:22px}
+.lognum{font-family:var(--serif);font-weight:900;font-size:clamp(44px,8vw,72px);color:transparent;-webkit-text-stroke:1.4px var(--ink);line-height:.9}
+.sec-head p{grid-column:1/-1;color:var(--ink2);max-width:46em}
+.alt{background:var(--paper2)}
+.dark{background:var(--ink);color:#EAF1F5}
+.dark .sec-head p,.dark .mute{color:#B8C8D3}
+.dark .lognum{-webkit-text-stroke-color:#EAF1F5}
+.dark .seg{border-color:#EAF1F5}.dark .seg button.on{background:var(--buoy);color:#fff}.dark .rule .mute{color:var(--mute)}
+
+/* summary log */
+.loglist{counter-reset:l;display:grid;gap:0;border-top:2px solid var(--ink)}
+.loglist li{list-style:none;display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.loglist li::before{counter-increment:l;content:counter(l,decimal-leading-zero);font-family:var(--serif);font-weight:900;font-size:30px;color:var(--buoy);line-height:1}
+.loglist b{font-weight:800}
+
+/* QA */
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.qbox{background:var(--card);border-left:5px solid var(--buoy);padding:20px 20px 18px}
+.qbox .q{font-family:var(--serif);font-weight:800;font-size:19px;margin-bottom:10px}
+.verdict{display:grid;gap:8px;margin-top:10px}
+.verdict div{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:10px 12px;background:#fff;border:1px solid var(--line)}
+.verdict small{display:block;color:var(--mute);font-size:13px}
+.ambig{background:var(--amber-l);border:1px solid var(--amber);padding:14px 16px;margin-top:16px;font-size:15px}
+
+/* MAP */
+.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.two2{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.mapbox{background:#E6EEF0;border:2px solid var(--ink);position:relative}
+.mapbox svg{width:100%;height:auto;display:block}
+.port{cursor:pointer}
+.port:focus{outline:none}
+.port:focus circle.ring,.port.sel circle.ring{stroke:var(--ink);stroke-width:3}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.panel{background:var(--card);border:1px solid var(--line);padding:18px;min-height:420px}
+.panel h3{margin-top:0}
+.unitlist{display:grid;gap:14px;margin-top:10px}
+.unit{border-top:1px solid var(--line);padding-top:12px}
+.unit h4{font-size:16px;font-weight:800;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:center}
+th{font-weight:700;color:var(--ink2);background:rgba(15,42,61,.05);font-size:13px}
+td.l,th.l{text-align:left}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.note{font-size:13.5px;background:#fff;border-left:3px solid var(--sea);padding:9px 12px;margin-top:10px;color:var(--ink2)}
+.warn{border-left-color:var(--buoy)}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.bx{background:var(--card);border:1px solid var(--line);padding:18px}
+.c2{grid-column:span 2}.c3{grid-column:span 3}.c4{grid-column:span 4}.c6{grid-column:span 6}
+.big{font-family:var(--serif);font-weight:900;font-size:clamp(40px,7vw,64px);line-height:1}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+
+/* simulator */
+.sim{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ctrl label{display:flex;justify-content:space-between;font-weight:700;font-size:15px;margin-top:12px}
+.ctrl input[type=range]{width:100%;accent-color:var(--buoy);height:32px}
+.ctrl output{font-family:var(--serif);font-weight:900;color:var(--buoy)}
+.readout{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.readout div{background:#fff;border:1px solid var(--line);padding:12px}
+.readout b{font-family:var(--serif);font-size:32px;font-weight:900;display:block;line-height:1.1}
+
+/* gauge (수능최저) */
+.gauge{display:grid;grid-template-columns:1fr 1.2fr;gap:20px}
+.gsel{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.gsel label{font-size:13px;font-weight:700;display:block;text-align:center}
+.gsel select{width:100%;font-size:18px;font-weight:800;padding:8px 2px;border:2px solid var(--ink);background:#fff;border-radius:var(--r);text-align:center;font-family:var(--serif)}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:var(--r);overflow:hidden;margin-top:12px;flex-wrap:wrap}
+.seg button{border:none;background:#fff;padding:8px 12px;font-weight:700;font-size:14px;min-height:40px}
+.seg button.on{background:var(--ink);color:#fff}
+.rules{display:grid;gap:10px}
+.rule{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);padding:12px 14px;border-left:6px solid var(--line)}
+.rule.ok{border-left-color:var(--kelp)} .rule.no{border-left-color:var(--buoy)} .rule.na{border-left-color:var(--sea)}
+.rule .res{font-family:var(--serif);font-weight:900;font-size:18px;text-align:right}
+.rule.ok .res{color:var(--kelp)} .rule.no .res{color:var(--buoy)} .rule.na .res{color:var(--sea)}
+
+/* seniors */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.chips button{border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;min-height:38px}
+.chips button.on{background:var(--ink);color:#fff}
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.case{background:var(--card);border:1px solid var(--line);padding:14px 16px;position:relative}
+.case .gpa{position:absolute;right:14px;top:10px;font-family:var(--serif);font-weight:900;font-size:30px;color:var(--ink2);opacity:.85}
+.case h4{font-size:15px;font-weight:800;margin-bottom:6px;padding-right:70px}
+.case ul{list-style:none;display:grid;gap:4px;font-size:14.5px}
+.case li{display:grid;grid-template-columns:1fr auto;gap:8px;border-top:1px dotted var(--line);padding-top:4px}
+.r-pass{color:var(--kelp);font-weight:800}.r-wait{color:var(--sea);font-weight:800}.r-fail{color:var(--buoy);font-weight:800}
+.case .meaning{font-size:13.5px;background:var(--amber-l);padding:8px 10px;margin-top:8px}
+
+/* compare majors */
+.majors{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:2px solid var(--ink)}
+.major{padding:14px;border-right:1px solid var(--line);background:var(--card)}
+.major:last-child{border-right:none}
+.major svg{width:46px;height:46px}
+.major h4{font-family:var(--serif);font-size:17px;margin:4px 0}
+.major p{font-size:14px;color:var(--ink2)}
+.quizq{display:grid;gap:10px;margin-top:14px}
+.quizq .qi{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);padding:10px 12px}
+.likert{display:flex;gap:4px}
+.likert button{width:42px;height:40px;border:1.5px solid var(--ink);background:#fff;font-weight:800;border-radius:var(--r)}
+.likert button.on{background:var(--ink);color:#fff}
+.fitbars{display:grid;gap:8px;margin-top:10px}
+.fitbar{display:grid;grid-template-columns:110px 1fr 40px;gap:8px;align-items:center;font-size:14px;font-weight:700}
+.fitbar .t{height:14px;background:var(--paper2);position:relative}
+.fitbar .t i{position:absolute;left:0;top:0;bottom:0;background:var(--sea);transition:width .4s}
+
+/* inquiry */
+.inq-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.inq{background:var(--card);border:1px solid var(--line);padding:12px 14px}
+.inq h4{font-size:15.5px;font-weight:800;line-height:1.45}
+.inq .meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.inq details summary{cursor:pointer;font-size:13.5px;color:var(--sea);font-weight:700;list-style:none}
+.inq details summary::before{content:"＋ "}
+.inq details[open] summary::before{content:"－ "}
+.inq details p,.inq details ol{font-size:14px;margin-top:6px}
+.inq ol{padding-left:18px}
+.star{color:var(--buoy)}
+.feature{display:grid;grid-template-columns:240px 1fr;gap:24px;background:var(--card);border:2px solid var(--ink);padding:22px;margin-top:22px}
+.feature .art svg{width:100%;height:auto}
+.feature .no{font-family:var(--serif);font-weight:900;font-size:56px;color:var(--buoy);line-height:1}
+.kv{display:grid;grid-template-columns:110px 1fr;border-top:1px solid var(--line);font-size:15px}
+.kv dt{font-weight:800;padding:7px 0;border-bottom:1px solid var(--line);color:var(--ink2)}
+.kv dd{padding:7px 0;border-bottom:1px solid var(--line)}
+.steps{counter-reset:s;list-style:none;display:grid;gap:6px;margin:8px 0}
+.steps li{position:relative;padding-left:34px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center}
+.calc{background:#fff;border:1px dashed var(--ink2);padding:12px;margin-top:12px}
+.calc input{width:64px;padding:7px 4px;border:1.5px solid var(--ink2);border-radius:4px;font-size:15px;text-align:center}
+.calc table td{padding:4px}
+
+/* study */
+.alloc{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.arow{display:grid;grid-template-columns:70px 1fr 60px;gap:8px;align-items:center;font-weight:700}
+.arow input{width:100%;accent-color:var(--ink)}
+.stack{display:flex;height:34px;border:2px solid var(--ink);margin-top:12px}
+.stack div{display:grid;place-items:center;color:#fff;font-size:12.5px;font-weight:800;overflow:hidden;transition:flex-basis .3s}
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink)}
+.ladder div{padding:14px;border-right:1px solid var(--line);background:var(--card)}
+.ladder div:last-child{border-right:none}
+.ladder b{font-family:var(--serif);font-size:24px;display:block;color:var(--sea)}
+
+/* timeline */
+.tl{position:relative;display:grid;gap:0;margin-left:8px;border-left:3px solid var(--ink)}
+.tl div{position:relative;padding:8px 0 14px 22px}
+.tl div::before{content:"";position:absolute;left:-9px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.tl div.key::before{background:var(--buoy);border-color:var(--buoy)}
+.tl b{font-family:var(--serif)}
+.check{display:grid;gap:8px}
+.check label{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);padding:10px 12px;font-size:15px;min-height:48px;cursor:pointer}
+.check input{width:22px;height:22px;accent-color:var(--kelp);flex:none}
+.check label.done{color:var(--mute);text-decoration:line-through}
+.pbar{height:10px;background:var(--paper2);margin:8px 0 12px}
+.pbar i{display:block;height:100%;background:var(--kelp);width:0;transition:width .3s}
+
+.swap{display:grid;grid-template-columns:1fr 30px 1fr;gap:6px;align-items:center;font-size:15px}
+.swap .x{background:#fff;border:1px solid var(--line);padding:10px 12px;text-decoration:line-through;color:var(--mute)}
+.swap .o{background:var(--kelp-l);border:1px solid var(--kelp);padding:10px 12px;font-weight:700}
+.letter{font-family:var(--serif);font-size:clamp(18px,2.8vw,22px);line-height:1.8;border-left:4px solid var(--buoy);padding:6px 0 6px 18px}
+footer{padding:36px 0 60px;font-size:13.5px;color:var(--ink2)}
+footer li{margin-left:18px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:90}
+.toast.show{opacity:1}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .two,.two2{grid-template-columns:minmax(0,1fr)!important}
+  .hero .wrap,.mapgrid,.qa,.sim,.gauge,.alloc,.feature{grid-template-columns:1fr}
+  .hero-art{order:-1;max-width:460px}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .c2,.c3,.c4,.c6{grid-column:span 2}
+  .cases,.inq-list{grid-template-columns:1fr}
+  .majors{grid-template-columns:1fr 1fr}
+  .major{border-bottom:1px solid var(--line)}
+  .ladder{grid-template-columns:1fr 1fr}
+  .feature .art{max-width:220px}
+  .panel{min-height:0}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr 1fr 1fr}
+  .hero-stats b{font-size:24px}
+  .gsel{grid-template-columns:repeat(5,1fr);gap:4px}
+  .gsel select{font-size:16px}
+  .readout b{font-size:26px}
+  .swap{grid-template-columns:1fr}
+  .swap span{display:none}
+  .fitbar{grid-template-columns:92px 1fr 34px}
+  .loglist li{grid-template-columns:44px 1fr}
+  .loglist li::before{font-size:24px}
+}
+@media print{
+  body{background:#fff;font-size:12pt}
+  .topnav,.cta,.btn,.chips,.seg,.toast,.hero-art{display:none!important}
+  section.blk{padding:18px 0;break-inside:auto}
+  .reveal{opacity:1!important;transform:none!important}
+  .dark{background:#fff;color:#000}
+  .bx,.case,.feature,.inq{break-inside:avoid}
+  .inq details{display:block}
+}
+
+.print-all{display:none}.reveal,.fade{opacity:1;transform:none;animation:none}.print-university h4{margin:9px 0 3px}.print-university{margin:16px 0}.print-university table{margin-bottom:8px}
+@media print{@page{size:A4;margin:13mm 12mm 14mm}body{background:white!important;color:#142b3b;font-size:10.5pt;line-height:1.52;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{max-width:none;padding:0}.hero .wrap{display:block;padding:0 0 12px}.hero h1{font-size:32pt}.hero-stats b{font-size:22pt}.hero .lead{max-width:none}.hero-art,.topnav,.cta,.btn,.chips,.seg,.toast,#s3 .mapgrid,#s3 .legend,#s3 .mapbox,#s3 .panel,#s7 .quizq,#s7 .fitbars,#s7 #fitmsg,#s4 .ctrl,#s4 .readout,#s5 .gsel,#s5 .rules,#s10 #alloc,#s10 #allocReset,#s10 #stack,#s10 #allocMsg,#shrimpChart,#egOut{display:none!important}.print-all{display:block!important}section.blk{padding:12px 0;background:white!important}.dark,.dark .sec-head p,.dark .mute,.dark h3,.dark .small{color:#142b3b!important}.dark #mockchart{background:#102b3d!important}.sec-head{margin-bottom:12px;break-after:avoid}.lognum{font-size:32pt;color:#2a6f97;-webkit-text-stroke:0}.sec-head h2{font-size:20pt}.bx,.case,.feature,.inq,.qbox{background:white;box-shadow:none;padding:10px;break-inside:auto}.feature{display:block}.feature .art{float:left;width:105px;margin:0 12px 4px 0}.feature .art .no{font-size:23pt}.feature h3,.feature .kv,.feature .steps{break-inside:avoid}.feature .calc{clear:both}.qa,.mapgrid,.alloc,.sim,.gauge,.cases{display:block!important}.qbox,.case{margin-bottom:8px}.bento{display:block}.bento .bx{margin:8px 0}.majors{grid-template-columns:repeat(2,1fr)}.inq-list{grid-template-columns:repeat(2,1fr)}.inq{break-inside:avoid}.inq details>*{display:block!important}.inq details summary{display:none!important}details[open]{display:block}table{font-size:9pt;table-layout:auto}td,th{padding:4px;word-break:normal;overflow-wrap:anywhere}tr{break-inside:avoid}thead{display:table-header-group}h3,h4{break-after:avoid}p{orphans:3;widows:3}.tscroll{overflow:visible!important}.chart svg{max-height:265px}.chart #flow svg{min-width:0!important}.print-university{break-before:auto}.print-university h3{border-bottom:1px solid #294e69;padding-bottom:5px}.print-university table{margin-bottom:12px}.print-university h4{margin-top:8px}.calc input{width:40px;border:0;border-bottom:1px solid #888}.check label{min-height:30px;padding:4px}.check label.done{text-decoration:none}footer{padding:14px 0;font-size:9pt}.letter{font-size:13pt}.bx[style*="background:var(--ink)"]{background:white!important;color:#142b3b!important}.bx[style*="background:var(--ink)"] .kicker{color:#142b3b!important}#print-unis{break-before:page}.hero-stats span{font-size:9pt}}
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="섹션 이동">
+  <div class="wrap">
+    <div class="brand">대한이의 <i>항해일지</i></div>
+    <div class="navscroll" id="navscroll">
+      <a href="#s1">요약</a><a href="#s2">질문 답변</a><a href="#s3">항로 지도</a><a href="#s4">내신</a>
+      <a href="#s5">수능최저</a><a href="#s6">선배 사례</a><a href="#s7">전공 비교</a><a href="#s8">학생부</a>
+      <a href="#s9">탐구</a><a href="#s10">공부법</a><a href="#s11">실행계획</a><a href="#s12">부모님께</a>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker fade">2028학년도 대입 · 진로진학 상담보고서</div>
+      <h1 class="fade d1">대한이의<em>바다로 가는 항로</em></h1>
+      <p class="lead fade d2">낚시를 좋아하던 소년이 <b>바다 생물을 연구하는 사람</b>이 되기까지. 지금 성적이 어디쯤인지, 어느 항구(대학)로 갈 수 있는지, 무엇부터 해야 하는지 한 보고서에 담았습니다. 학생·보호자 개별 배부용입니다.</p>
+      <div class="hero-stats fade d3">
+        <div><b>2.96</b><span>5등급제 누적 내신<br>(2학년 1학기까지)</span></div>
+        <div><b>4.95</b><span>부산 통계 대응 참고값<br>(개인 환산 아님)</span></div>
+        <div><b class="t-buoy">영어</b><span>가장 먼저<br>보완할 과목</span></div>
+      </div>
+      <div class="cta fade d4">
+        <a class="btn" href="#s3">⚓ 항로 지도 펼치기</a>
+        <a class="btn ghost" href="#s1">3분 요약 읽기</a><button class="btn ghost" onclick="window.print()">A4 인쇄</button>
+      </div>
+    </div>
+    <div class="hero-art fade d2" aria-hidden="true">
+      <svg viewBox="0 0 440 380">
+        <defs>
+          <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#0F2A3D" stroke-opacity=".08"/></pattern>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A6F97"/><stop offset="1" stop-color="#0F2A3D"/></linearGradient>
+        </defs>
+        <rect width="440" height="380" fill="url(#grid)"/>
+        <circle cx="352" cy="74" r="40" fill="#E4572E" opacity=".9"/>
+        <rect x="0" y="170" width="440" height="210" fill="url(#sea)"/>
+        <path d="M0 170 Q 27 160 55 170 T 110 170 T 165 170 T 220 170 T 275 170 T 330 170 T 385 170 T 440 170 V182 H0Z" fill="#3E86AE"/>
+        <g opacity=".25" stroke="#EAF1F5" fill="none"><path d="M20 230 q30 -8 60 0 t60 0"/><path d="M250 260 q30 -8 60 0 t60 0"/><path d="M90 320 q30 -8 60 0 t60 0"/></g>
+        <g class="boat">
+          <path d="M120 168 L250 168 L232 190 L138 190 Z" fill="#F3EEE3" stroke="#0F2A3D" stroke-width="3"/>
+          <rect x="160" y="138" width="50" height="30" fill="#F3EEE3" stroke="#0F2A3D" stroke-width="3"/>
+          <rect x="170" y="146" width="12" height="10" fill="#2A6F97"/><rect x="188" y="146" width="12" height="10" fill="#2A6F97"/>
+          <line x1="225" y1="168" x2="300" y2="102" stroke="#0F2A3D" stroke-width="3"/>
+          <path d="M300 102 L318 250" stroke="#EAF1F5" stroke-width="1.4" stroke-dasharray="3 3"/>
+          <circle cx="318" cy="252" r="4" fill="#E4572E"/>
+        </g>
+        <g class="fish1"><path d="M330 286 q22 -16 44 0 q-22 16 -44 0z M374 286 l14 -10 v20z" fill="#F7EBCB"/><circle cx="342" cy="283" r="2.4" fill="#0F2A3D"/></g>
+        <g class="fish2"><path d="M70 262 q18 -12 36 0 q-18 12 -36 0z M106 262 l11 -8 v16z" fill="#DCEFE7"/><circle cx="80" cy="260" r="2" fill="#0F2A3D"/></g>
+        <g fill="#C98E12" opacity=".9"><circle cx="190" cy="345" r="2"/><circle cx="198" cy="330" r="1.5"/><circle cx="205" cy="315" r="1.2"/></g>
+        <text x="20" y="40" font-family="Noto Serif KR,serif" font-size="13" font-weight="800" fill="#0F2A3D">LOG · 2026.12</text>
+        <text x="20" y="58" font-family="Pretendard,sans-serif" font-size="11.5" fill="#3B5264">출항지: 김해 · 목적지: 수산·해양 생명 분야</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- 1 SUMMARY -->
+<section class="blk" id="s1">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">01</div><h2>3분 핵심 요약</h2>
+      <p>윤대한 학생(김해임호고 2학년)의 학생부(2026.12.9. 출력, 2학년 1학기까지)와 진로진학 상담카드를 바탕으로 작성했습니다. 대상 입시는 <b>2028학년도 대입</b>이고, 수시 원서 접수는 2027년 9월입니다.</p></div>
+    <ol class="loglist reveal">
+      <li><div><b>1지망 학과명을 먼저 확인해야 합니다.</b> 상담카드에 '부경대 수산생명과'라고만 적혀 있어 <b>수산생명의학과</b>인지 <b>수산생명과학부</b>인지 알 수 없습니다. 두 곳은 과거 등록자 성적분포와 공부 내용이 크게 다르므로 둘 다 분석했습니다.</div></li>
+      <li><div><b>부경대 두 모집단위는 과거 등록자 성적분포가 서로 다릅니다.</b> 최근 교과 70% cut(과거 9등급)은 수산생명의학과가 2.06, 수산생명과학부가 3.53입니다.</div></li>
+      <li><div><b>전남대(여수)와 제주대 수산생명의학과는 희망 지원 검토 후보입니다.</b> 남은 학기 성적과 수능 준비, 실제 대학별 반영 방법을 확인해야 합니다.</div></li>
+      <li><div><b>학생부종합전형을 꼭 함께 준비하세요.</b> 과거 9등급 4.75의 전남대 수산생명의학과 지원 기록에 <b>교과 최저 미충족 및 종합 충원합격</b>이 각각 있습니다. 동일 학생 여부는 확정할 수 없습니다.</div></li>
+      <li><div><b>같은 공부를 할 수 있는 국립대를 넓게 보세요.</b> 경상국립대(통영) 해양식품생명의학부(교과 최저 미적용, 지역인재 자격 확인 필요), 공주대·군산대·목포대·강릉원주대 수산생명의학과가 있습니다.</div></li>
+      <li><div><b>가장 급한 과목은 영어입니다.</b> 영어Ⅰ 33점(평균 58.5), 성취도 E, 4등급이고, 모의고사도 8등급입니다.</div></li>
+      <li><div><b>수학과 상대적으로 우수한 탐구 영역을 활용하는 전략을 검토합니다.</b> 2028 수능은 통합사회·통합과학 체제라서, 대학이 탐구를 '1과목'으로 보는지 '2과목 평균'으로 보는지에 따라 결과가 달라집니다. 아래 <a href="#s5">계산기</a>로 직접 확인해 보세요.</div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 2 QA -->
+<section class="blk alt" id="s2">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">02</div><h2>대한이가 물어본 질문</h2>
+      <p>상담카드 질문: "저의 성적으로 제가 관심 있는 대학교와 과에 갈 수 있는지 여부, 못 갈 경우 다른 방향을 가르쳐 주세요."</p></div>
+    <div class="qa reveal">
+      <div class="qbox">
+        <div class="q">Q1. 지금 성적으로 갈 수 있을까?</div>
+        <p>지금 성적만으로 합격·불합격을 정할 수는 없습니다. 다만 <b>현재 위치</b>는 아래와 같습니다.</p>
+        <div class="verdict">
+          <div><span><b>1지망 부경대</b> 수산생명의학과<small>교과 70% cut 2.06 · 종합 50% 3.32(2025)</small></span><span class="tag t-buoy">지원 검토</span></div>
+          <div><span><b>1지망 부경대</b> 수산생명과학부<small>교과 70% cut 3.53 · 종합 4.06(2026)</small></span><span class="tag t-buoy">지원 검토</span></div>
+          <div><span><b>2지망 전남대(여수)</b> 수산생명의학과<small>교과 4.40 · 종합 4.51 · 2026 교과 최저 2합 8</small></span><span class="tag t-amber">지원 검토</span></div>
+          <div><span><b>3지망 제주대</b> 수산생명의학과<small>교과 4.08 · 2028 최저 확인 필요</small></span><span class="tag t-amber">지원 검토</span></div>
+        </div>
+        <p class="src">모든 수치는 과거 9등급제 최종 등록자 기준입니다(대학어디가 2026). 2028학년도 5등급제와 직접 비교할 수 없습니다. 지원군 분류는 보류합니다.</p>
+      </div>
+      <div class="qbox" style="border-left-color:var(--kelp)">
+        <div class="q">Q2. 못 가면 어떤 방향이 있을까?</div>
+        <p><b>방향을 넓히는 것은 꿈을 낮추는 것이 아닙니다.</b> 같은 바다에 닿는 항로를 여러 개 확보하는 일입니다.</p>
+        <table style="margin-top:10px">
+          <tr><th class="l">방향</th><th class="l">후보</th></tr>
+          <tr><td class="l"><b>A. 같은 학과, 다른 국립대</b></td><td class="l">경상국립대(통영) 해양식품생명의학부, 공주대(예산)·군산대·목포대·강릉원주대 수산생명의학과</td></tr>
+          <tr><td class="l"><b>B. 같은 대학, 이웃 학과</b></td><td class="l">부경대 수산생명과학부(자원생물학·양식응용생명과학), 제주대 해양생명과학과, 전남대(여수) 스마트수산자원관리학과·해양수산광역</td></tr>
+          <tr><td class="l"><b>C. 관심을 넓게</b></td><td class="l">해양생태·해양환경·해양바이오 분야. 대한이의 학생부는 '질병 치료'보다 <b>'바다 생태 연구'</b> 기록이 더 많습니다</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="ambig reveal"><b>⚠ 1지망 학과명 확인 필요</b> — 상담카드 1순위 칸에 '(부경)대 (수산생명과)학과'라고 적혀 있습니다. 2·3순위는 '수산생명의학과'라고 분명히 적혀 있어서 1순위도 같은 학과일 수 있지만, '수산생명과학부'를 줄여 쓴 것일 수도 있습니다. 상담에서 꼭 확인해 주세요.</div>
+  </div>
+</section>
+
+<!-- 3 MAP (signature) -->
+<section class="blk" id="s3">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">03</div><h2>항로 지도 — 어느 항구로 갈까?</h2>
+      <p>지도 위의 <b>항구(대학)</b>를 누르면 입결, 수능최저, 선배 사례가 오른쪽에 펼쳐집니다. 점의 색은 희망 대학과 추가 탐색 대학을 구분합니다.</p></div>
+    <div class="mapgrid reveal">
+      <div>
+        <div class="mapbox"><svg id="map" viewBox="0 0 400 480" role="img" aria-label="대학 위치 개략 지도"></svg></div>
+        <div class="legend">
+          <span><i style="background:var(--buoy)"></i>도전·지원 검토</span>
+          <span><i style="background:var(--amber)"></i>지원 검토</span>
+          <span><i style="background:var(--kelp)"></i>추가 검토</span>
+          <span><i style="background:var(--sea)"></i>상대적으로 추가 검토</span>
+          <span><i style="background:#fff;border:2px solid var(--ink)"></i>출발지(김해)</span>
+        </div>
+        <p class="src">지도는 위치 관계를 보여 주는 개략도입니다. 거리와 모양은 실제와 다릅니다.</p>
+      </div>
+      <div class="panel" id="panel" aria-live="polite"></div>
+    </div>
+    <div class="bx reveal" style="margin-top:22px">
+      <h3>한눈에 비교 — 2026학년도 교과전형 70% cut</h3>
+      <p class="small mute">과거 9등급 기준(숫자가 작을수록 높은 성적)입니다. 개인의 통계 대응값은 입결 그래프에 겹쳐 표시하지 않습니다. 대학마다 환산 방식이 다르므로 이 그림으로 합격 여부를 판단하면 안 됩니다.</p>
+      <div class="chart" id="dotplot"></div>
+      <p class="src"><b>출처</b> 대학어디가 2023~2026 수시입결자료(남악고 김현석 정리본) '대학자료' 시트. 경상국립대 해양식품생명의학부는 2026 교과(일반), 강릉원주대는 2026 교과(일반교과) 기준입니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 GRADES -->
+<section class="blk alt" id="s4">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">04</div><h2>지금 내 위치 — 내신 분석</h2>
+      <p>학생부 성적(5등급제)을 기준으로 계산했습니다. 상담카드에 적은 성적과 다른 곳은 학생부를 따랐습니다.</p></div>
+    <div class="bento reveal">
+      <div class="bx c2"><div class="small mute">누적 내신 (전과목 학점 가중)</div><div class="big">2.96</div><p class="small">207 ÷ 70학점 = 2.957<br>국영수사과(한국사 포함) 198/67 = 2.96 · 국영수과 152/53 = 2.87</p></div>
+      <div class="bx c4 chart"><div class="small mute" style="margin-bottom:4px">학기별 평균 (낮을수록 좋음)</div><div id="semchart"></div></div>
+      <div class="bx c6 chart"><h3 style="margin-top:0">과목 평균보다 몇 점 높을까? (원점수 − 과목평균)</h3>
+        <p class="small mute">오른쪽(초록)은 평균보다 높고, 왼쪽(주황)은 낮다는 뜻입니다. 학기를 눌러 바꿔 보세요.</p>
+        <div class="chips" id="semtabs"><button class="on" data-s="2">2학년 1학기</button><button data-s="1">1학년 2학기</button><button data-s="0">1학년 1학기</button></div>
+        <div id="diffchart"></div>
+      </div>
+      <div class="bx c6"><h3 style="margin-top:0">학기별·과목별 성적표</h3>
+        <div class="tscroll"><table>
+          <tr><th>학기</th><th>국어</th><th>수학</th><th>영어</th><th>한국사</th><th>사회</th><th>과학</th><th>기타</th></tr>
+          <tr><td>1-1</td><td>3 · C<br><small>61/66.2</small></td><td><b>2 · A</b><br><small>72/64.1</small></td><td>3 · D<br><small>52/64.5</small></td><td>3 · C<br><small>65/63.9</small></td><td>3 · B<br><small>70/68.7</small></td><td>3 · <b>A</b><br><small>76/66.8</small></td><td>—</td></tr>
+          <tr><td>1-2</td><td>3 · C<br><small>62/62.1</small></td><td>3 · C<br><small>57/60.5</small></td><td>3 · D<br><small>53/63.4</small></td><td>3 · C<br><small>67/64.8</small></td><td class="t-buoy">4 · D<br><small>45/66.0</small></td><td>3 · <b>A</b><br><small>78/70.5</small></td><td>—</td></tr>
+          <tr><td>2-1</td><td>화법과언어<br>3 · C <small>61/59.5</small></td><td><b>대수 2 · B</b><br><small>67/56.3</small></td><td class="t-buoy"><b>영어Ⅰ 4 · E</b><br><small>33/58.5</small></td><td>—</td><td>—</td><td>화학 3·<b>A</b> <small>82/71.8</small><br>생명 3·B <small>70/66.2</small><br>지구 <b>2</b>·C <small>78/64.1</small></td><td>일본어<br>3 · C</td></tr>
+        </table></div>
+        <div class="note">화학은 A(성취기준 도달도)와 3등급(상대적 위치)이 함께 기록되어 있습니다. 수강자 52명, A 비율 48.1%입니다. 성취도와 석차등급은 서로 다른 지표이며, 소인수 과목에서는 소수의 석차 차이가 등급에 영향을 줄 수 있습니다.</div>
+        <div class="note warn"><b>상담카드와 학생부가 다른 곳:</b> 1-1 영어(카드 4 / 학생부 3), 1-2 수학(카드 2 / 학생부 3), 1-2 사회(카드 3 / 학생부 4). 2-1에는 한국사·사회 과목을 이수하지 않았는데 카드에는 3등급으로 적혀 있습니다.</div>
+      </div>
+      <div class="bx c3"><h3 style="margin-top:0">과목별 상담 판단</h3>
+        <table>
+          <tr><th class="l">과목</th><th class="l">판단</th></tr>
+          <tr><td class="l">과학</td><td class="l"><span class="tag t-kelp">강점</span> 원점수가 매 학기 평균 이상. 통합과학·화학 A</td></tr>
+          <tr><td class="l">수학</td><td class="l"><span class="tag t-kelp">강점</span> 대수 2등급. 학기마다 오르내림이 있어 누적 복습 필요</td></tr>
+          <tr><td class="l">생명과학</td><td class="l"><span class="tag t-amber">핵심 보완</span> 희망 전공의 중심 과목. B → A 목표</td></tr>
+          <tr><td class="l">국어</td><td class="l"><span class="tag t-amber">개선 중</span> 평균과의 차이 −5.2 → −0.1 → +1.5</td></tr>
+          <tr><td class="l">영어</td><td class="l"><span class="tag t-buoy">최우선</span> 성취도 D → D → E</td></tr>
+        </table>
+      </div>
+      <div class="bx c3 chart"><h3 style="margin-top:0">5등급 → 9등급, 어디쯤일까?</h3>
+        <div id="scale59"></div>
+        <p class="small">부산 표본(98개교, 15,978명)에서 5등급 3.00은 상위 49.96%, 2.83은 상위 42.75%입니다. 대한이(2.96)는 <b>상위 42.75~49.96% 사이</b>입니다.</p>
+        <p class="src">부산교육청 학력개발원 조견표(전과목 기준)와 경기진학지도협의회 표(국영수사과 기준)입니다. 둘 다 2학년 1학기까지 3개 학기 누적 기준의 <b>통계 참고값</b>이며, 대한이의 실제 9등급 성적이 아닙니다.</p>
+      </div>
+    </div>
+
+    <div class="bx" style="margin-top:16px"><h3>상담카드 핵심 응답 및 성적 검산</h3><p>수산계열 희망, 진로 확신도 5/5, 학과 정보는 대략 파악, 교과전형 관심, 학과 적성·학비 중시. 수학·과학에 자신 있고 국어·영어에 어려움을 느낌. 학원 이용, 평일 자기주도 학습 약 3시간, 개념 정리 중심, 성적 변화 자기평가는 비슷함, 집중력 고민. 별도의 선호·비선호 과목 및 3학년 선택과목은 확인 필요.</p><table><tr><th>학기</th><th>석차등급 반영 학점</th><th>등급×학점</th><th>평균</th></tr><tr><td>1-1</td><td>23</td><td>65</td><td>2.83</td></tr><tr><td>1-2</td><td>23</td><td>73</td><td>3.17</td></tr><tr><td>2-1</td><td>24</td><td>69</td><td>2.88</td></tr><tr><th>누적</th><th>70</th><th>207</th><th>2.96</th></tr></table><p class="small">석차등급 없는 체육·예술·과학탐구실험·교양 등 제외. 부산 대응값 4.95(전과목 가중평균 2.96), 경기 자료는 국영수사과 단순평균 53/18=2.94를 별도로 적용(인접 기준 2.833~3.000의 대응값 4.41~4.72). 두 자료를 평균내지 않습니다.</p><p class="src">학생부 PDF 6·9쪽, 상담카드 1~2쪽. 5→9등급 비교표 자료.</p></div><div class="bx reveal" style="margin-top:14px">
+      <h3 style="margin-top:0">🧭 내신 항로 시뮬레이터 — 남은 두 학기로 얼마나 바뀔까?</h3>
+      <p class="small mute">2학년 2학기와 3학년 1학기 목표 평균을 움직여 보세요. 대학별 공식 환산점수나 합격 가능성이 아니라, 누적 평균이 어떻게 바뀌는지 보여 주는 계산기입니다.</p>
+      <div class="sim">
+        <div class="ctrl">
+          <label for="s22">2학년 2학기 목표 평균 <output id="o22">2.50</output></label>
+          <input type="range" id="s22" min="1" max="5" step="0.05" value="2.5">
+          <label for="c22">2학년 2학기 반영 학점 <output id="oc22">24</output></label>
+          <input type="range" id="c22" min="12" max="30" step="1" value="24">
+          <label for="s31">3학년 1학기 목표 평균 <output id="o31">2.50</output></label>
+          <input type="range" id="s31" min="1" max="5" step="0.05" value="2.5">
+          <label for="c31">3학년 1학기 반영 학점 <output id="oc31">24</output></label>
+          <input type="range" id="c31" min="12" max="30" step="1" value="24">
+          <div class="chips" style="margin-top:12px"><button data-p="3">현 상태 유지(3.0)</button><button data-p="2.5">조금 향상(2.5)</button><button data-p="2">크게 향상(2.0)</button></div>
+        </div>
+        <div>
+          <div class="readout">
+            <div><span class="small mute">최종 누적 예상 (5등급)</span><b id="rCum">2.77</b><span class="small" id="rDelta"></span></div>
+            <div><span class="small mute">성적 계산 기준</span><b id="r9">5등급</b><span class="small" id="r9r"></span></div>
+          </div>
+          <div class="print-all"><h4>남은 두 학기 각 24학점 가정</h4><table><tr><th>두 학기 평균</th><th>최종 누적</th></tr><tr><td>3.00</td><td>2.97</td></tr><tr><td>2.75</td><td>2.87</td></tr><tr><td>2.50</td><td>2.77</td></tr><tr><td>2.25</td><td>2.67</td></tr><tr><td>2.00</td><td>2.57</td></tr><tr><td>1.50</td><td>2.36</td></tr><tr><td>1.00</td><td>2.16</td></tr></table></div><div class="note">현재 확정분: 70학점, 등급×학점 합 207. 계산식: (207 + 2-2 평균×학점 + 3-1 평균×학점) ÷ (70 + 학점 합). 3개 학기 표본을 5개 학기 성적에 적용하지 않습니다.</div>
+          <div class="note warn">2학년 2학기 상담카드 등급은 예상치입니다. 모든 과목과 학점이 확정되면 다시 계산하세요.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 CSAT -->
+<section class="blk dark" id="s5">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">05</div><h2>모의고사 & 수능최저 계기판</h2>
+      <p>상담카드에 적힌 2026년 6월·9월 학력평가 등급입니다. 두 시험이 모두 '국7·수4·영8·한7·탐7·탐3'으로 똑같이 적혀 있어서 <b>실제 성적표를 다시 확인</b>해야 합니다.</p></div>
+    <div class="gauge reveal">
+      <div>
+        <div class="chart" id="mockchart" style="background:rgba(255,255,255,.04);padding:10px"></div>
+        <p class="small mute" style="margin-top:10px">2028 수능은 탐구가 통합사회·통합과학입니다. 탐구1 = 통합사회(7), 탐구2 = 통합과학(3)으로 <b>가정</b>했습니다. 실제 과목은 확인이 필요합니다.</p>
+      </div>
+      <div>
+        <h3 style="color:#fff">내 등급을 넣고 기준을 통과하는지 확인하기</h3>
+        <div class="gsel" id="gsel"></div>
+        <div class="small" style="margin-top:10px;color:#B8C8D3">아래 탐구 방식은 가정 비교입니다. 대학별 확정 기준이 아닙니다:</div>
+        <div class="seg" id="tmode" role="group" aria-label="탐구 반영 방식"><button class="on" data-m="top1">상위 1과목</button><button data-m="avgf">2과목 평균(절사)</button><button data-m="avgr">2과목 평균(반올림)</button></div>
+        <div class="rules" id="rules" style="margin-top:14px;color:var(--ink)"></div>
+        <p class="small" style="margin-top:10px;color:#B8C8D3">이 결과는 해당 모의고사 기준의 연습일 뿐이며, 실제 수능 결과를 보장하지 않습니다. 기준은 2028 대학 시행계획·교육청 정리자료이며, 최종 모집요강으로 다시 확인해야 합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 SENIORS -->
+<section class="blk" id="s6">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">06</div><h2>먼저 항해한 선배들의 기록</h2>
+      <p><b>주의:</b> 프로젝트에 첨부된 창원 지역 일반고(남고·여고) 2024~2026 졸업생의 수시 합불자료입니다. <b>대한이 학교(김해임호고) 선배 자료가 아니며</b>, 같은 경남 지역 일반고 학생들의 실제 결과로만 참고합니다. 합격만 기록되어 있어서 최종 등록 대학은 확인할 수 없습니다.</p></div>
+    <div class="bento reveal">
+      <div class="bx c2"><div class="small mute">남고 자연계열 원서<br>(9등급 전교과 4.40~5.20)</div><div class="big">308<span style="font-size:22px">건</span></div><p class="small">합격 39건·충원 53건·불합격 215건·미확인 1건. 고유 학생 수 확인 불가.</p></div>
+      <div class="bx c4 chart"><div class="small mute">전형별 원서와 합격(충원 포함)</div><div id="typechart"></div></div>
+      <div class="bx c6 chart"><h3 style="margin-top:0">유사 성적대 대학별 원서 수와 합격(충원 포함) 수 — 일부 대학</h3><div id="unichart"></div>
+        <div class="note warn">과거 지원 원서 건수입니다. 여러 원서가 한 학생에게 속할 수 있으므로 합격률·개인 합격 가능성으로 해석하지 않습니다.</div>
+      </div>
+    </div>
+    <div class="bx" style="margin-top:14px"><h3>넓은 성적대 전체 원서 확인 (4.30~5.30, 계열 전체)</h3><table><tr><th>학교</th><th>합격</th><th>충원</th><th>불합격</th><th>미확인</th><th>원서</th></tr><tr><td>남고</td><td>69</td><td>89</td><td>397</td><td>7</td><td>562</td></tr><tr><td>여고</td><td>58</td><td>82</td><td>258</td><td>1</td><td>399</td></tr><tr><th>합계</th><th>127</th><th>171</th><th>655</th><th>8</th><th>961</th></tr></table><p class="small">정리 시트 전체 행 조회. 2024~2026 졸업연도 기준이며 고유 학생 수와 최종 등록은 확인 불가. 검색 범위는 상담용이며 환산등급·합격 가능 범위가 아닙니다. 아래는 전 성적 구간의 수산·해양 관련 직접 기록입니다.</p></div><h3 class="reveal" style="margin-top:28px">수산·해양 관련 직접 사례 (전체 성적 구간에서 찾음)</h3>
+    <div class="chips reveal" id="casefilter"><button class="on" data-f="all">전체</button><button data-f="fish">수산생명의학·수산생명과학</button><button data-f="gnu">경상국립대 통영</button><button data-f="pknu">부경대</button></div>
+    <div class="cases" id="cases"></div>
+    <div class="bx reveal" style="margin-top:16px">
+      <h3 style="margin-top:0">선배 기록이 알려 주는 것</h3>
+      <table>
+        <tr><th class="l" style="width:28%">구분</th><th class="l">내용</th></tr>
+        <tr><td class="l"><b>비교할 수 있는 점</b></td><td class="l">9등급 4.75의 동일 성적 프로필에서 전남대 교과 최저 미충족과 종합 충원합격 기록이 각각 확인됩니다. 동일 학생 여부는 확정할 수 없습니다. 부경대 수산생명의학과 교과는 9등급 2점대 선배가 합격하고 4점대 선배는 불합격했습니다.</td></tr>
+        <tr><td class="l"><b>비교할 수 없는 점</b></td><td class="l">선배들은 9등급제, 대한이는 5등급제입니다. 학교가 다르고, 2028학년도에는 대학별 환산 방식이 바뀝니다. 학생부 내용과 공부 시간은 확인할 수 없습니다. 일부 수능 자료는 원본에 있으나 동일 학생 식별이 확정되지 않아 개인별 비교는 하지 않습니다.</td></tr>
+        <tr><td class="l"><b>그래서 할 일</b></td><td class="l">내신 향상 + 수학·과학 수능최저 연습 + 종합전형용 탐구 기록. 세 가지를 동시에 준비합니다.</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 7 MAJORS -->
+<section class="blk alt" id="s7">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">07</div><h2>비슷해 보이지만 다른 전공들</h2>
+      <p><b>수산생명과학과 수산생명의학은 관련은 있지만 배우는 내용과 진로가 다릅니다.</b> 물고기를 좋아한다는 이유만으로 수산생명의학과가 가장 맞다고 정할 수는 없습니다.</p></div>
+    <div class="majors reveal" id="majors"></div>
+    <div class="bx reveal" style="margin-top:16px">
+      <h3 style="margin-top:0">🎣 나에게 맞는 바다 전공 찾기 (5문항)</h3>
+      <p class="small mute">각 질문에 얼마나 궁금한지 1(별로)~3(아주) 중에서 골라 보세요. 정답이 있는 시험이 아니라 생각을 정리하는 도구입니다.</p>
+      <div class="quizq" id="quizq"></div>
+      <div class="fitbars" id="fitbars"></div><div class="print-all"><p>다섯 질문에 1(별로)~3(매우)로 직접 표시하세요.</p><p>① 어류 서식환경　② 건강한 사육　③ 질병·치료　④ 수온·오염　⑤ 해양생물 활용</p><p>나의 응답: ①___ ②___ ③___ ④___ ⑤___</p></div>
+      <div class="note" id="fitmsg"></div>
+    </div>
+    <div class="note reveal">관련 법령상 수산질병관리사 국가시험 응시자격을 충족하는 교육과정을 이수해야 합니다. 대학별 졸업·전공 배정과 응시 요건을 확인하세요. 전남대(여수)와 군산대 학과 안내에도 대표 진로로 소개되어 있습니다. 경상국립대 해양식품생명의학부는 입학 후 전공(해양식품공학/수산생명의학)을 배정받는 구조이므로, <b>수산생명의학전공 배정 기준과 면허 응시 요건</b>을 꼭 확인하세요.</div>
+  </div>
+</section>
+
+<!-- 8 RECORD -->
+<section class="blk" id="s8">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">08</div><h2>학생부 경쟁력 — 다섯 개의 나침반</h2>
+      <p>대학의 공식 평가 점수가 아니라, 앞으로의 준비 방향을 정하기 위한 상담용 평가입니다. 2학년 창의적 체험활동의 시간과 일부 이력은 있으나 세부 특기사항·행동특성은 미완성입니다.</p></div>
+    <div class="bento reveal">
+      <div class="bx c2 chart"><div id="radar"></div><p class="small mute" style="text-align:center">성장성 판단 보류 · 도식은 상담용 범주이며 점수 아님</p></div>
+      <div class="bx c4">
+        <table>
+          <tr><th class="l">영역</th><th>평가</th><th class="l">근거 → 다음 단계</th></tr>
+          <tr><td class="l"><b>학업 준비도</b></td><td><span class="tag t-amber">보완 필요</span></td><td class="l">과학 원점수 꾸준히 평균 이상, 화학·통합과학 A. 그러나 영어 E, 통합사회2 D, 모의고사 국어 7·영어 8. → 관련 과목 성취도를 지키며 영어 회복</td></tr>
+          <tr><td class="l"><b>탐구의 질</b></td><td><span class="tag t-ink">보통</span></td><td class="l">과학탐구실험에서 '수온에 따른 용존산소량' 직접 측정, 생명과학에서 동해·남해 pH 자료(2015~2021) 그래프 분석. → 반복 측정·오차 분석을 더하기</td></tr>
+          <tr><td class="l"><b>성장성</b></td><td><span class="tag t-sea">판단 보류</span></td><td class="l">1학년 조사 중심(플라스틱 오염) → 2학년 분석 중심(산성화·수열 모델)으로 발전 중. 2학년 창체·행특은 아직 기록 전</td></tr>
+          <tr><td class="l"><b>진로·전공 연결성</b></td><td><span class="tag t-kelp">강함</span></td><td class="l">국어·수학·영어·한국사·통합과학·인간과 철학·일본어까지 '바다'로 연결됨. 단 '수산 질병·양식' 직접 기록은 생명과학의 '양식어류 백신 토론' 하나뿐 → 보강 필요</td></tr>
+          <tr><td class="l"><b>자기주도·협업</b></td><td><span class="tag t-kelp">강함</span></td><td class="l">행동특성: 학습 부족을 스스로 알고 시간대별 계획 실천, 갈등 조율. 화학: 학급 캠페인 주도. 봉사 1학년 10시간, 2학년 19시간(헌혈 포함)</td></tr>
+        </table>
+      </div>
+      <div class="bx c6">
+        <h3 style="margin-top:0">관심이 '탐구 능력'으로 자라는 다섯 단계</h3>
+        <div class="chart" id="flow"></div>
+        <p class="small">학생부에 억지로 '바다'라는 단어를 넣을 필요는 없습니다. 이미 관심은 충분히 드러나 있습니다. 이제는 <b>질문 → 측정 → 해석</b>이 보이는 기록이 필요합니다. 수산생명의학과를 지원한다면 관심이 <b>'물고기 건강, 수질, 질병 예방'</b>으로 좁혀지는 장면을 만들어 주세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 INQUIRY -->
+<section class="blk alt" id="s9">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">09</div><h2>추천 탐구 — 집에서도 할 수 있는 바다 실험</h2>
+      <p>모두 일반 고등학생이 집이나 과학실에서 <b>1~4주 안에, 저렴한 재료로</b> 할 수 있는 활동입니다. 아래는 <b>아직 하지 않은 추천 활동</b>이며, 실제로 수행한 것만 학생부에 기록될 수 있습니다.</p></div>
+    <div class="chips reveal" id="inqfilter"><button class="on" data-f="all">전체 16</button><button data-f="exp">실험</button><button data-f="data">공공데이터</button><button data-f="read">문헌·설문</button></div>
+    <div class="inq-list reveal" id="inqlist"></div>
+
+    <!-- featured 1 -->
+    <article class="feature reveal" id="f1">
+      <div class="art"><div class="no">①</div>
+        <svg viewBox="0 0 220 220" aria-label="브라인쉬림프 부화 실험 그림">
+          <rect x="10" y="60" width="200" height="140" fill="#F3EEE3"/>
+          <g fill="none" stroke="#0F2A3D" stroke-width="2.5">
+            <path d="M25 90 h32 v90 h-32z"/><path d="M68 90 h32 v90 h-32z"/><path d="M111 90 h32 v90 h-32z"/><path d="M154 90 h32 v90 h-32z"/>
+          </g>
+          <rect x="27" y="120" width="28" height="58" fill="#DCEAF3"/><rect x="70" y="115" width="28" height="63" fill="#BFD7E8"/><rect x="113" y="110" width="28" height="68" fill="#9FC3DC"/><rect x="156" y="105" width="28" height="73" fill="#7FAFD0"/>
+          <g font-family="Pretendard,sans-serif" font-size="11" font-weight="800" fill="#0F2A3D" text-anchor="middle"><text x="41" y="198">0%</text><text x="84" y="198">1%</text><text x="127" y="198">3%</text><text x="170" y="198">5%</text></g>
+          <g fill="#E4572E"><ellipse cx="120" cy="140" rx="5" ry="2.2"/><ellipse cx="132" cy="155" rx="5" ry="2.2"/><ellipse cx="124" cy="166" rx="5" ry="2.2"/><ellipse cx="80" cy="150" rx="5" ry="2.2"/></g>
+          <g transform="translate(110 22)"><ellipse cx="0" cy="12" rx="22" ry="7" fill="#E4572E"/><circle cx="-18" cy="9" r="3" fill="#0F2A3D"/><path d="M-4 18 l-6 10 M4 18 l2 10 M12 17 l8 8" stroke="#0F2A3D" stroke-width="2"/></g>
+          <text x="110" y="15" text-anchor="middle" font-family="Pretendard,sans-serif" font-size="10.5" fill="#3B5264">브라인쉬림프 유생(확대)</text>
+        </svg>
+      </div>
+      <div>
+        <span class="tag t-buoy">대표 탐구 · 실험 · 1주</span>
+        <h3>소금물 농도에 따라 브라인쉬림프(양식 먹이생물)는 얼마나 깨어날까?</h3>
+        <p><b>왜 이 탐구?</b> 브라인쉬림프는 양식장에서 어린 물고기에게 주는 먹이입니다. '양식 생물이 건강하게 자라는 환경'을 직접 다루므로 수산생명의학·양식과 바로 연결되고, 과학탐구실험의 '수온·용존산소' 실험을 잇는 후속 탐구가 됩니다.</p>
+        <dl class="kv" style="margin-top:10px">
+          <dt>질문</dt><dd>바닷물보다 짜거나 싱거우면 부화가 줄어들까?</dd>
+          <dt>가설</dt><dd>바닷물과 비슷한 약 3%에서 가장 많이 부화할 것이다.</dd>
+          <dt>준비물</dt><dd>브라인쉬림프 알(인터넷 약 5천 원), 천일염, 주방저울, 투명컵 6개, 스포이트, 손전등, 휴대폰 카메라</dd>
+          <dt>변인</dt><dd><b>바꾸는 것</b> 소금 농도 0·1·2·3·4·5%(용액 500g 기준 소금 0·5·10·15·20·25g, 물 500·495·490·485·480·475g) / <b>재는 것</b> 1 mL 속 부화 개체 수 / <b>같게 하는 것</b> 물의 양, 알의 양, 온도(약 25℃), 빛, 시간</dd>
+        </dl>
+        <ol class="steps">
+          <li>농도별 소금물을 만들고 컵에 이름표를 붙입니다.</li>
+          <li>각 컵에 같은 양의 알(작은 숟가락 1/4)을 넣습니다.</li>
+          <li>24·36·48시간 뒤 같은 조명 조건에서 관찰하고, 채취 직전 용액을 부드럽게 섞습니다. 유생을 한쪽으로 몰아 채취하지 않습니다.</li>
+          <li>스포이트로 1 mL를 떠서 흰 접시에 놓고 휴대폰으로 확대 촬영합니다.</li>
+          <li>사진을 보며 수를 셉니다. 한 컵에서 3번 떠서 평균을 냅니다.</li>
+          <li>날짜를 바꿔 같은 실험을 3회 반복하고 엑셀 막대그래프로 정리합니다.</li>
+        </ol>
+        <div class="calc">
+          <b>📒 기록 계산기</b> <span class="small mute">— 24시간 뒤 1 mL 속 개체 수(3회)를 입력하면 평균과 그래프가 그려집니다.</span>
+          <div class="tscroll"><table id="shrimpT"><tr><th>농도</th><th>1회</th><th>2회</th><th>3회</th><th>평균</th></tr></table></div>
+          <div class="chart" id="shrimpChart"></div>
+        </div>
+        <p class="small" style="margin-top:8px"><b>오차·한계</b> 알의 양이 정확히 같지 않고, 셀 때 놓칠 수 있습니다. 반복과 평균으로 줄입니다. <b>예상과 다르면</b> 컵마다 온도가 달랐는지, 알이 오래됐는지 점검합니다. <b>후속 질문</b> 수온을 20℃와 28℃로 바꾸면 결과가 달라질까? <b>안전</b> 살아 있는 생물은 자연에 방류하지 않습니다. 생물 취급·폐기 방법은 교사와 제품 안내에 따라 정하고, 실험 후 손을 씻습니다.</p>
+      </div>
+    </article>
+
+    <!-- featured 2 -->
+    <article class="feature reveal" id="f2">
+      <div class="art"><div class="no">②</div>
+        <svg viewBox="0 0 220 220" aria-label="해양 산성화 모형 실험 그림">
+          <g fill="none" stroke="#0F2A3D" stroke-width="2.5"><path d="M30 70 v110 q0 12 12 12 h56 q12 0 12 -12 v-110"/><path d="M120 70 v110 q0 12 12 12 h56 q12 0 12 -12 v-110"/></g>
+          <rect x="32" y="110" width="76" height="80" fill="#DCEAF3"/><rect x="122" y="110" width="76" height="80" fill="#F7EBCB"/>
+          <path d="M52 160 q18 -22 36 0 q-18 10 -36 0z" fill="#fff" stroke="#0F2A3D" stroke-width="2"/>
+          <path d="M142 162 q16 -16 32 0 q-16 8 -32 0z" fill="#fff" stroke="#0F2A3D" stroke-width="2" stroke-dasharray="3 2"/>
+          <g fill="#2A6F97"><circle cx="150" cy="140" r="2"/><circle cx="160" cy="128" r="1.6"/><circle cx="170" cy="136" r="2.2"/><circle cx="182" cy="122" r="1.4"/></g>
+          <g font-family="Pretendard,sans-serif" font-size="11" font-weight="800" fill="#0F2A3D" text-anchor="middle"><text x="70" y="62">수돗물 (대조)</text><text x="160" y="62">식초 희석액</text><text x="70" y="210">질량 유지</text><text x="160" y="210" fill="#E4572E">질량 감소?</text></g>
+          <text x="110" y="28" text-anchor="middle" font-family="Pretendard,sans-serif" font-size="11" fill="#3B5264">달걀껍데기 = 조개껍데기와 같은 탄산칼슘</text>
+        </svg>
+      </div>
+      <div>
+        <span class="tag t-buoy">대표 탐구 · 실험 · 1~2주</span>
+        <h3>물이 산성일수록 껍데기는 더 많이 녹을까? — 해양 산성화 모형</h3>
+        <p><b>왜 이 탐구?</b> 2학년 화학 세특(산호 백화현상)과 생명과학 세특(산성화가 패류 껍데기에 미치는 영향)의 <b>직접 후속 실험</b>입니다. 지금까지 '조사'했던 내용을 '측정'으로 바꿔 줍니다.</p>
+        <dl class="kv" style="margin-top:10px">
+          <dt>질문</dt><dd>용액의 pH가 낮을수록 탄산칼슘 껍데기의 질량이 더 많이 줄어들까?</dd>
+          <dt>준비물</dt><dd>달걀껍데기(속막 제거 후 말림), 수돗물, 탄산수, 식초, pH 시험지, 0.01 g 저울, 컵 12개</dd>
+          <dt>변인</dt><dd><b>바꾸는 것</b> 용액 4종(수돗물·탄산수·식초 10배 희석·식초 5배 희석) / <b>재는 것</b> 질량 감소율(%) / <b>같게 하는 것</b> 껍데기 약 2 g, 용액 100 mL, 온도, 기간</dd>
+        </dl>
+        <ol class="steps">
+          <li>각 용액의 pH를 시험지로 재서 기록합니다.</li>
+          <li>껍데기 질량을 잰 뒤 용액에 넣습니다(용액마다 3개씩).</li>
+          <li>7일 뒤 꺼내 동일한 방법으로 헹구고 완전히 건조한 뒤 질량을 잽니다. 3일 결과도 비교하려면 별도 시료를 추가합니다.</li>
+          <li>감소율(%) = (처음 − 나중) ÷ 처음 × 100 으로 계산하고 평균을 냅니다.</li>
+        </ol>
+        <div class="calc">
+          <b>📒 감소율 계산기</b><div class="tscroll"><table><tr><th>용액</th><th>반복</th><th>초기 pH</th><th>처음(g)</th><th>7일 후(g)</th><th>감소율(%)</th></tr><tr><td>수돗물</td><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>수돗물</td><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>수돗물</td><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>탄산수</td><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>탄산수</td><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>탄산수</td><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>식초 10배 희석</td><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>식초 10배 희석</td><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>식초 10배 희석</td><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>식초 5배 희석</td><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>식초 5배 희석</td><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>식초 5배 희석</td><td>3</td><td></td><td></td><td></td><td></td></tr></table></div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px">
+            <label>처음 질량 <input id="eg0" type="number" step="0.01" inputmode="decimal" placeholder="2.00"> g</label>
+            <label>나중 질량 <input id="eg1" type="number" step="0.01" inputmode="decimal" placeholder="1.80"> g</label>
+            <b id="egOut" style="font-family:var(--serif);font-size:22px;color:var(--buoy)">— %</b>
+          </div>
+        </div>
+        <p class="small" style="margin-top:8px"><b>한계(꼭 보고서에 쓰기)</b> 식초는 실제 해수의 이산화탄소에 의한 산성화와 산의 종류·완충작용이 다릅니다. 해양 산성화 자체를 재현한 것이 아니라 탄산칼슘의 산 반응을 관찰하는 정성적 모형입니다. 결과를 실제 패류 피해량으로 확대하지 않습니다. <b>후속 질문</b> 굴·조개 양식장은 산성화에 어떻게 대응할까?(문헌 조사) <b>안전</b> 식초 희석액만 사용하고 눈에 튀지 않게 합니다.</p>
+      </div>
+    </article>
+
+    <!-- featured 3 -->
+    <article class="feature reveal" id="f3">
+      <div class="art"><div class="no">③</div>
+        <svg viewBox="0 0 220 220" aria-label="고수온과 양식 피해 자료 분석 그림">
+          <rect x="20" y="30" width="180" height="150" fill="#fff" stroke="#0F2A3D" stroke-width="2"/>
+          <g stroke="#D6CBB4"><line x1="20" y1="80" x2="200" y2="80"/><line x1="20" y1="130" x2="200" y2="130"/></g>
+          <g fill="#2A6F97"><circle cx="50" cy="150" r="5"/><circle cx="80" cy="132" r="5"/><circle cx="110" cy="120" r="5"/><circle cx="140" cy="96" r="5"/><circle cx="170" cy="70" r="5"/></g>
+          <line x1="40" y1="155" x2="185" y2="62" stroke="#E4572E" stroke-width="2.5" stroke-dasharray="6 4"/>
+          <text x="110" y="200" text-anchor="middle" font-family="Pretendard,sans-serif" font-size="11" font-weight="700" fill="#0F2A3D">고수온 특보 지속일수 →</text>
+          <text x="14" y="105" text-anchor="middle" transform="rotate(-90 14 105)" font-family="Pretendard,sans-serif" font-size="11" font-weight="700" fill="#0F2A3D">양식 피해 →</text>
+          <text x="110" y="20" text-anchor="middle" font-family="Pretendard,sans-serif" font-size="10.5" fill="#6B7A86">모양 예시(실제 자료 아님)</text>
+        </svg>
+      </div>
+      <div>
+        <span class="tag t-buoy">대표 탐구 · 공공데이터 · 2주</span>
+        <h3>바다가 뜨거워지면 양식 생물 피해도 늘어날까?</h3>
+        <p><b>왜 이 탐구?</b> 실험 도구 없이 할 수 있고, 대수 세특(지수함수 모델)과 지구과학(해수 순환)을 '수산생물의 건강' 문제로 이어 줍니다. 수산생명의학과를 진지하게 희망한다면 꼭 추천합니다.</p>
+        <ol class="steps">
+          <li>통영이나 거제 등 <b>한 지역</b>을 고릅니다.</li>
+          <li>국립수산과학원 자료에서 연도별 고수온 특보 발령·해제 날짜를 찾아 <b>지속일수</b>를 계산합니다.</li>
+          <li>해양수산부·경상남도 보도자료에서 같은 지역·연도의 양식 피해량(마리) 또는 피해액을 찾습니다.</li>
+          <li>엑셀에 정리하고 산점도와 추세선을 그립니다.</li>
+          <li>고수온이 물고기의 대사량·산소 요구량·스트레스에 주는 영향을 교과서와 공공기관 자료로 설명합니다.</li>
+          <li>양식장의 고수온 피해 예방 방법(차광막, 산소 공급, 조기 출하 등)을 조사해 장단점을 비교합니다.</li>
+        </ol>
+        <div class="tscroll"><table>
+          <tr><th>연도</th><th>고수온 지속일수(일)</th><th>최고 수온(℃)</th><th>피해량(마리)</th><th>피해액(만원)</th><th>출처</th></tr>
+          <tr><td>2021</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2022</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2023</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>2024</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2025</td><td></td><td></td><td></td><td></td><td></td></tr>
+        </table></div>
+        <p class="small" style="margin-top:8px"><b>해석할 때 주의</b> 두 자료가 함께 움직여도 '수온 때문'이라고 바로 결론 내리면 안 됩니다. 양식 마릿수, 어종, 조사 방법 같은 다른 원인도 함께 생각합니다. 2026년 연간 집계가 아직 없으면 2025년까지만 맞춰 조사합니다. <b>후속 질문</b> 수온이 오르면 물에 녹는 산소는 어떻게 바뀔까? 어종마다 견디는 정도가 다를까?</p>
+      </div>
+    </article>
+    <p class="src reveal"><b>자료 찾는 곳</b> <a href="https://www.nifs.go.kr">국립수산과학원</a> · <a href="https://www.khoa.go.kr">국립해양조사원</a> · <a href="https://kosis.kr">KOSIS</a> · <a href="https://www.mof.go.kr">해양수산부</a> · <a href="https://www.data.go.kr">공공데이터포털</a> · <a href="https://scienceon.kisti.re.kr">ScienceON</a>. 각 누리집에서 '연안 수온', '고수온 특보', '양식 피해'를 검색하세요.</p>
+  </div>
+</section>
+
+<!-- 10 STUDY -->
+<section class="blk" id="s10">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">10</div><h2>공부 항법 — 시간보다 방법</h2>
+      <p>대한이는 평일에 학교·학원 수업을 빼고 <b>약 3시간</b> 스스로 공부합니다. 주로 '개념 정리' 방식이고, 가장 큰 고민은 '집중력'입니다. 시간을 늘리기보다 <b>방법과 집중</b>을 바꾸는 것이 우선입니다.</p></div>
+    <div class="alloc reveal">
+      <div class="bx">
+        <h3 style="margin-top:0">⏱ 하루 3시간 나누기</h3>
+        <p class="small mute">슬라이더로 과목별 시간을 조절해 보세요. 권장안은 영어 60·수학 50·국어 30·과학 30·통합사회 10분입니다.</p>
+        <div id="alloc"></div>
+        <div class="stack" id="stack"></div>
+        <p id="allocMsg" style="margin-top:8px;font-weight:700"></p>
+        <button class="btn ghost" id="allocReset" style="margin-top:6px">권장 시간표로 되돌리기</button>
+      </div>
+      <div class="bx">
+        <h3 style="margin-top:0">공부 방법 바꾸기</h3>
+        <div class="chart" id="method"></div>
+        <ul style="margin:10px 0 0 18px">
+          <li>개념은 <b>책을 덮고 설명해 보기</b>로 마무리합니다.</li>
+          <li>틀린 이유를 '개념 모름 / 실수 / 자료 해석' 중 하나로 적습니다.</li>
+          <li><b>집중력:</b> 25분 공부 + 5분 휴식으로 시작하고, 익숙해지면 50분 + 10분으로 늘립니다. 휴대폰은 다른 방에 둡니다.</li>
+          <li>공부한 '시간'보다 <b>맞힌 문제 수, 외운 단어 수</b>를 기록합니다.</li>
+          <li>잠을 줄이는 계획은 권하지 않습니다.</li>
+        </ul>
+      </div>
+    </div>
+    <h3 class="reveal" style="margin-top:26px">영어 계단 — 한 번에 말고, 한 칸씩</h3>
+    <div class="ladder reveal">
+      <div><span class="small mute">1주차</span><b>단어 20개</b>교과서 본문 단어 매일 20개 + 기본 문장 5개 해석<br><small class="mute">확인: 다음 날 80% 기억</small></div>
+      <div><span class="small mute">2주차</span><b>문장 뼈대</b>주어·동사·목적어 찾기, 짧은 문장 10개 끊어 읽기<br><small class="mute">확인: 10문장 중 7개</small></div>
+      <div><span class="small mute">3주차</span><b>짧은 독해</b>쉬운 지문 하루 2개, 중심 내용 한 문장 말하기<br><small class="mute">확인: 요약 노트 10개</small></div>
+      <div><span class="small mute">4주차</span><b>본문 다시 쓰기</b>교과서 본문을 우리말 → 영어로 다시 써 보기<br><small class="mute">확인: 주말 자가 시험</small></div>
+    </div>
+    <p class="small reveal" style="margin-top:8px">목표도 계단식으로 잡습니다. 모의고사는 8 → 6 → 5 → 4등급, 내신은 <b>3등급 회복</b>이 첫 목표입니다.</p>
+    <div class="tscroll reveal" style="margin-top:16px"><table>
+      <tr><th class="l">과목</th><th class="l">매일</th><th class="l">매주</th><th class="l">확인 방법</th></tr>
+      <tr><td class="l"><b>수학</b></td><td class="l">개념 복습 10분 → 기본문제 15분 → 유형 15분 → 오답 10분</td><td class="l">모의고사 4점 문제 3개 오답 정리</td><td class="l">기본문제 정답률 및 오답 재풀이 성공률 점검</td></tr>
+      <tr><td class="l"><b>국어</b></td><td class="l">비문학 지문 1개, 문단별 한 줄 요약, 어휘 3~5개</td><td class="l">틀린 이유를 '단어·구조·선지'로 분류</td><td class="l">요약 노트 7장</td></tr>
+      <tr><td class="l"><b>생명과학·화학</b></td><td class="l">교과서 그림·그래프를 말로 설명하기</td><td class="l">주 2회 자료 해석 문제 풀기</td><td class="l">생명과학 성취도 A</td></tr>
+      <tr><td class="l"><b>통합사회</b></td><td class="l">단원별 자료·그래프 문제 5개</td><td class="l">백지 복습 1회</td><td class="l">학평 5등급 이내</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- 11 PLAN -->
+<section class="blk alt" id="s11">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">11</div><h2>실행 계획 — 지금부터 원서까지</h2>
+      <p>교육청 정리자료상 2028 대입 수시는 2027년 9월 20~23일 중 3일 이상, 학생부 작성 기준일은 8월 31일, 수능은 11월 18일입니다(울산진로진학지원센터 정리자료).</p></div>
+    <div class="mapgrid two reveal">
+      <div class="tl">
+        <div class="key"><b>이번 주</b><br>실제 모의고사 성적표와 탐구 과목명 확인, 1지망 학과명 확정</div>
+        <div><b>12월</b><br>2학년 2학기 성적 확인, 희망 학과 교육과정 비교</div>
+        <div class="key"><b>겨울방학</b><br>영어 매일 60분 루틴, 수학 기본문제 반복, <b>대표 탐구 1개 완성</b></div>
+        <div><b>3월</b><br>3학년 선택과목 확정, 통합사회·통합과학 수능 대비 시작</div>
+        <div><b>4~5월</b><br>중간고사: 영어 3등급, 생명과학 A 목표</div>
+        <div class="key"><b>6월</b><br>모의평가로 수학·과학 수능최저 점검 → 영역별 전략 수정</div>
+        <div><b>7월</b><br>실제 수행한 탐구 정리, 후속 질문 기록</div>
+        <div class="key"><b>8월</b><br>2028 모집요강 확인(수능최저·탐구 반영·지역 자격·전공배정), 6장 구성</div>
+        <div><b>9월</b><br>수시 지원: 교과·종합 병행</div>
+      </div>
+      <div>
+        <div class="bx">
+          <h3 style="margin-top:0">✅ 이번 주 실천 점검표 <span class="small mute" id="chkCount">0/9</span></h3>
+          <div class="pbar"><i id="chkBar"></i></div>
+          <div class="check" id="check"></div>
+          <button class="btn ghost" id="copyChk" style="margin-top:10px">📋 점검표 복사</button>
+        </div>
+        <div class="bx" style="margin-top:14px">
+          <h3 style="margin-top:0">수시 6장 구성 예시 (현재 기준 초안)</h3>
+          <table>
+            <tr><th>구분</th><th class="l">후보</th><th>전형</th></tr>
+            <tr><td><span class="tag t-buoy">희망 검토</span></td><td class="l">부경대 수산생명의학과 또는 수산생명과학부</td><td>종합 또는 교과</td></tr>
+            <tr><td><span class="tag t-amber">지원 검토</span></td><td class="l">전남대(여수) 수산생명의학과</td><td><b>종합+교과</b></td></tr>
+            <tr><td><span class="tag t-amber">지원 검토</span></td><td class="l">제주대 수산생명의학과 또는 해양생명과학과</td><td>교과</td></tr>
+            <tr><td><span class="tag t-kelp">추가 검토</span></td><td class="l">공주대(예산)·군산대·목포대 수산생명의학과 중 택</td><td>교과</td></tr>
+            <tr><td><span class="tag t-sea">추가 검토</span></td><td class="l">경상국립대(통영) 해양식품생명의학부</td><td>교과 일반·지역인재</td></tr>
+          </table>
+          <p class="small mute" style="margin-top:6px">2학년 2학기·3학년 1학기 성적과 2028 모집요강을 본 뒤 다시 조정합니다. 수능최저가 있는 곳과 없는 곳을 섞어 위험을 나눕니다. 정시는 현재 국어 7·영어 8로 비중을 두기 어렵습니다.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bx reveal" style="margin-top:16px">
+      <h3 style="margin-top:0">차이(Gap) 분석</h3>
+      <div class="tscroll"><table>
+        <tr><th class="l">영역</th><th class="l">현재</th><th class="l">목표</th><th class="l">해야 할 일</th></tr>
+        <tr><td class="l"><b>정량(내신)</b></td><td class="l">5등급 2.96</td><td class="l">누적 2.6~2.8</td><td class="l">남은 두 학기 평균 2.0~2.5. 영어·통합사회 회복</td></tr>
+        <tr><td class="l"><b>수능최저</b></td><td class="l">수4·탐구2 3(과목명 확인 필요)</td><td class="l">2합 8 안정 충족</td><td class="l">수학 3등급 안정화. 탐구가 평균으로 반영되면 통합사회도 필요</td></tr>
+        <tr><td class="l"><b>학생부</b></td><td class="l">해양 생태 중심</td><td class="l">수질·질병·양식 기록 추가</td><td class="l">대표 탐구 1~2개</td></tr>
+        <tr><td class="l"><b>제도</b></td><td class="l">호남·제주 지역인재 자격 확인 필요</td><td class="l">부·울·경 지역 전형 활용</td><td class="l">경상국립대 지역인재, 부경대 지역혁신인재 자격 확인</td></tr>
+        <tr><td class="l"><b>준비</b></td><td class="l">학과 정보 '대략' 앎</td><td class="l">전형 조건을 직접 확인</td><td class="l">학과 교육과정·면허 정보 정리</td></tr>
+      </table></div>
+    </div>
+    <div class="bx reveal" style="margin-top:16px">
+      <h3 style="margin-top:0">3학년 선택과목 방향</h3>
+      <p>전남대(여수) 수산생명의학과의 2028 권장과목 자료상 핵심과목군은 <b>화학, 생명과학</b>입니다(예시 과목: 물질과 에너지, 화학 반응의 세계, 세포와 물질대사, 생물의 유전). 학교 편성표 안에서 <b>세포와 물질대사 또는 생물의 유전 + 화학 진로선택 1과목</b>을 우선 검토하세요. 해양 계열(해양수산광역 등)은 지구과학 계열도 권장합니다. 확률과 통계는 자료 분석에 도움이 됩니다. 2022 개정 교육과정에서는 진로선택과목도 원칙적으로 석차등급과 성취도가 함께 산출되며 예외 과목은 별도 확인합니다. 성취도와 석차등급을 함께 고려하세요.</p>
+      <p class="src"><b>출처</b> 프로젝트 첨부 「2028학년도 권역별 대학별 권장과목」. 다른 대학의 필수·권장 여부는 공식 자료로 확인한 곳만 이렇게 표현했습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 PARENTS -->
+<section class="blk" id="s12">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="lognum">12</div><h2>학부모님께 · 선생님의 한마디</h2></div>
+    <div class="mapgrid two2 reveal">
+      <div>
+        <p>대한이는 진로 이유가 분명하고(낚시 → 바다 생물), 학생부가 그 이야기를 1학년부터 꾸준히 담고 있습니다. 이러한 관심은 학생부종합전형 준비에 활용할 수 있는 근거입니다.</p>
+        <p>성적이 부족하다는 이유로 바다 분야를 포기하게 하기보다, <b>같은 공부를 할 수 있는 여러 국립대</b>를 함께 찾아 주세요. 학비와 전공 적합성, 지원 조건을 함께 비교할 수 있습니다. 제주대·전남대(여수)는 등록금 외에 기숙사비·생활비·교통비도 함께 비교해 보세요.</p>
+        <p>낚시를 공부를 방해하는 취미로만 보지 않으셔도 됩니다. 물고기 종류·계절·수온에 관심을 갖도록 대화해 주시면 좋은 진로 탐색이 됩니다. 다만 취미를 꼭 학생부 활동으로 만들어야 한다는 부담은 주지 않는 것이 좋습니다.</p>
+        <h3 style="margin-top:18px">이렇게 물어봐 주세요</h3>
+        <div style="display:grid;gap:8px">
+          <div class="swap"><div class="x">오늘 몇 시간 공부했니?</div><span>→</span><div class="o">오늘 새로 이해한 건 뭐야?</div></div>
+          <div class="swap"><div class="x">부경대 갈 수 있겠니?</div><span>→</span><div class="o">거기서 제일 배우고 싶은 과목은 뭐야?</div></div>
+          <div class="swap"><div class="x">영어 성적이 왜 이렇게 낮니?</div><span>→</span><div class="o">이번 주 영어에서 뭐가 조금 나아졌어?</div></div>
+          <div class="swap"><div class="x">꼭 그 대학이어야 해?</div><span>→</span><div class="o">좋아하는 분야를 공부할 다른 대학도 찾아봤어?</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="bx" style="background:var(--ink);color:#EAF1F5;border:none">
+          <div class="kicker" style="color:#F7B49E">상담 선생님의 한마디</div>
+          <p class="letter" style="margin-top:10px">대한아, 너는 이미 '왜 이 길을 가고 싶은지' 스스로 말할 수 있는 학생이야. 그건 성적보다 만들기 어려운 힘이란다. 영어 기초를 조금씩 회복하고 수학·과학의 강점을 키우면 선택지를 넓힐 수 있어. 다음 상담 때 스스로 만든 탐구 질문을 들려줘.</p>
+        </div>
+        <div class="bx" style="margin-top:14px">
+          <h3 style="margin-top:0">다음 상담에서 확인할 것</h3>
+          <ol style="margin-left:18px">
+            <li>1지망 부경대 학과: 수산생명의학과인지 수산생명과학부인지</li>
+            <li>6월·9월 학평 실제 성적표, 탐구1·2가 각각 통합사회·통합과학 중 무엇인지</li>
+            <li>2학년 2학기 확정 성적과 과목 구성</li>
+            <li>3학년 선택과목 편성표</li>
+            <li>수산질병관리사 직업에 대한 관심 정도(수산생명의학 vs 해양생태 진로 구분)</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="blk print-all" id="print-unis"><div class="wrap"><h2>대학별 상세 입결 비교표</h2><p class="small">2024~2026 수시 · 대학어디가 대학자료 시트. 일반 지원 중심, 부경대 지역혁신 포함. 모집단위의 과거 명칭 기준. ※ 50·70% cut 역전 자료는 해석 보류. 자료 없음은 원자료 빈칸이며 대학 미공개 여부는 별도 확인.</p><div class="print-university"><h3>국립부경대</h3><p class="small">교육청 2028 시행계획 정리 기준: 교과성적우수인재·지역혁신인재 교과 90%+출결 10%, 자연계열 수학 포함 2합 8. 백경인재 자연계열 수학 포함 2합 7. 모집단위·지역 자격 및 탐구 반영은 대학 최종 요강 확인.</p><h4>수산생명의학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(교과성적)</td><td>2024</td><td>11</td><td>9</td><td>9</td><td>2</td><td>2</td><td>14839</td></tr><tr><td>교과(교과성적)</td><td>2025</td><td>5</td><td>6.2</td><td>6</td><td>2.13</td><td>2.16</td><td>15014</td></tr><tr><td>교과(교과성적)</td><td>2026</td><td>5</td><td>5</td><td>8</td><td>1.92</td><td>2.06</td><td>15252</td></tr><tr><td>교과(지역혁신인재)</td><td>2024</td><td>5</td><td>5</td><td>3</td><td>3</td><td>3</td><td>14898</td></tr><tr><td>교과(지역혁신인재)</td><td>2025</td><td>4</td><td>8.5</td><td>4</td><td>2.22</td><td>자료 없음</td><td>15129</td></tr><tr><td>교과(지역혁신인재)</td><td>2026</td><td>4</td><td>6.25</td><td>10</td><td>2.15</td><td>2.26</td><td>15413</td></tr><tr><td>종합(학교생활)</td><td>2024</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>14955</td></tr><tr><td>종합(학교생활)</td><td>2025</td><td>3</td><td>16.67</td><td>2</td><td>3.32</td><td>자료 없음</td><td>15188</td></tr><tr><td>종합(학교생활)</td><td>2026</td><td>3</td><td>17.67</td><td>0</td><td>자료 없음</td><td>자료 없음</td><td>15472</td></tr></tbody></table><h4>수산생명과학부</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(교과성적)</td><td>2024</td><td>32</td><td>5</td><td>50</td><td>4</td><td>4</td><td>14838</td></tr><tr><td>교과(교과성적)</td><td>2025</td><td>20</td><td>5.8</td><td>35</td><td>3.44</td><td>3.65</td><td>15013</td></tr><tr><td>교과(교과성적)</td><td>2026</td><td>20</td><td>5.15</td><td>25</td><td>3.41</td><td>3.53</td><td>15251</td></tr><tr><td>교과(지역혁신인재)</td><td>2024</td><td>12</td><td>7</td><td>18</td><td>4</td><td>4</td><td>14897</td></tr><tr><td>교과(지역혁신인재)</td><td>2025</td><td>12</td><td>6.33</td><td>27</td><td>3.75</td><td>3.84</td><td>15128</td></tr><tr><td>교과(지역혁신인재)</td><td>2026</td><td>12</td><td>7.33</td><td>13</td><td>3.42</td><td>3.54</td><td>15412</td></tr><tr><td>종합(학교생활)</td><td>2024</td><td>18</td><td>10</td><td>6</td><td>4</td><td>4</td><td>14954</td></tr><tr><td>종합(학교생활)</td><td>2025</td><td>6</td><td>10.83</td><td>8</td><td>3.68</td><td>4</td><td>15187</td></tr><tr><td>종합(학교생활)</td><td>2026</td><td>6</td><td>14.5</td><td>2</td><td>3.86</td><td>4.06</td><td>15471</td></tr></tbody></table><h4>해양학전공</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(교과성적)</td><td>2024</td><td>18</td><td>7</td><td>20</td><td>4</td><td>4</td><td>14864</td></tr><tr><td>교과(교과성적)</td><td>2025</td><td>9</td><td>6.11</td><td>12</td><td>3.45</td><td>3.83</td><td>15041</td></tr><tr><td>교과(교과성적)</td><td>2026</td><td>9</td><td>5.89</td><td>17</td><td>3.49</td><td>3.61</td><td>15279</td></tr><tr><td>교과(지역혁신인재)</td><td>2024</td><td>5</td><td>7</td><td>11</td><td>4</td><td>4</td><td>14922</td></tr><tr><td>교과(지역혁신인재)</td><td>2025</td><td>4</td><td>8.75</td><td>7</td><td>3.55</td><td>자료 없음</td><td>15152</td></tr><tr><td>교과(지역혁신인재)</td><td>2026</td><td>4</td><td>7.5</td><td>5</td><td>3.69</td><td>3.73</td><td>15436</td></tr><tr><td>종합(학교생활)</td><td>2024</td><td>6</td><td>11</td><td>4</td><td>4</td><td>4</td><td>14978</td></tr><tr><td>종합(학교생활)</td><td>2025</td><td>4</td><td>12</td><td>7</td><td>3.82</td><td>자료 없음</td><td>15215</td></tr><tr><td>종합(학교생활)</td><td>2026</td><td>4</td><td>12.5</td><td>5</td><td>3.94</td><td>3.96</td><td>15499</td></tr></tbody></table><h4>수산과학대학자유전공학부</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(교과성적)</td><td>2025</td><td>43</td><td>6.77</td><td>43</td><td>3.6</td><td>3.82</td><td>15012</td></tr><tr><td>교과(교과성적)</td><td>2026</td><td>43</td><td>6.53</td><td>54</td><td>3.43</td><td>3.49</td><td>15250</td></tr><tr><td>종합(학교생활)</td><td>2025</td><td>12</td><td>12.33</td><td>4</td><td>3.76</td><td>3.86</td><td>15186</td></tr><tr><td>종합(학교생활)</td><td>2026</td><td>12</td><td>12.83</td><td>10</td><td>3.72</td><td>3.77</td><td>15470</td></tr></tbody></table><p class="small">2024 남고 4.27 교과 불합격, 2025 여고 2.47 지역혁신 합격, 2026 여고 4.18 수산생명과학부 교과 불합격.</p></div><div class="print-university"><h3>전남대 여수</h3><p class="small">2026 교과 일반 수산생명의학과 2합 8, 종합 고교생활우수자Ⅱ 수능최저 미적용(학교 지원자료). 2028 기준은 대학 원문·최종 요강 확인.</p><h4>수산생명의학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반)</td><td>2024</td><td>14</td><td>6.7</td><td>32</td><td>3.9</td><td>4.4</td><td>43096</td></tr><tr><td>교과(일반)</td><td>2025</td><td>12</td><td>4.8</td><td>12</td><td>4.63</td><td>5.31</td><td>43172</td></tr><tr><td>교과(일반)</td><td>2026</td><td>12</td><td>9.08</td><td>10</td><td>4.3</td><td>4.4</td><td>43224</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2024</td><td>8</td><td>8</td><td>9</td><td>4.04</td><td>4.15</td><td>43145</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2025</td><td>5</td><td>12.6</td><td>13</td><td>4.54</td><td>4.56</td><td>43206</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2026</td><td>5</td><td>9.2</td><td>8</td><td>4.48</td><td>4.51</td><td>43261</td></tr></tbody></table><h4>스마트수산자원관리학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반)</td><td>2024</td><td>13</td><td>1.8</td><td>9</td><td>5.91</td><td>6.36</td><td>43097</td></tr><tr><td>교과(일반)</td><td>2025</td><td>19</td><td>2.1</td><td>17</td><td>6.24</td><td>6.56</td><td>43173</td></tr><tr><td>교과(일반)</td><td>2026</td><td>19</td><td>2.26</td><td>23</td><td>5.89</td><td>6.17</td><td>43225</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2024</td><td>17</td><td>0.5</td><td>자료 없음</td><td>자료 없음</td><td>자료 없음</td><td>43146</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2025</td><td>9</td><td>1.9</td><td>7</td><td>6.45</td><td>7.03</td><td>43207</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2026</td><td>10</td><td>1</td><td>0</td><td>6.58</td><td>6.73</td><td>43262</td></tr></tbody></table><h4>해양수산광역</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반)</td><td>2025</td><td>61</td><td>3.1</td><td>120</td><td>5.85</td><td>7.47</td><td>43178</td></tr><tr><td>교과(일반)</td><td>2026</td><td>61</td><td>4.15</td><td>96</td><td>5.24</td><td>5.59</td><td>43230</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2025</td><td>24</td><td>2.1</td><td>23</td><td>6.36</td><td>6.75</td><td>43211</td></tr><tr><td>종합(고교생활Ⅱ)</td><td>2026</td><td>24</td><td>1.79</td><td>19</td><td>5.75</td><td>6.01</td><td>43266</td></tr></tbody></table><p class="small">2026 남고 4.75 교과 최저 미충족, 학종 충원합격 기록(동일 학생 확정 불가).</p></div><div class="print-university"><h3>제주대</h3><p class="small">2028 전형별 수능최저·서류·면접은 공식 최종 요강 확인 필요.</p><h4>수산생명의학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반학생)</td><td>2024</td><td>13</td><td>4.5</td><td>22</td><td>자료 없음</td><td>4.02</td><td>44740</td></tr><tr><td>교과(일반학생)</td><td>2025</td><td>12</td><td>5.5</td><td>18</td><td>4.22</td><td>4.24</td><td>44906</td></tr><tr><td>교과(일반학생)</td><td>2026</td><td>12</td><td>4.67</td><td>16</td><td>4.04</td><td>4.08</td><td>45105</td></tr><tr><td>종합(일반1-서류)</td><td>2026</td><td>3</td><td>9.33</td><td>3</td><td>자료 없음</td><td>자료 없음</td><td>45236</td></tr><tr><td>종합(일반학생)</td><td>2024</td><td>3</td><td>8.7</td><td>0</td><td>4.82</td><td>4.82</td><td>44852</td></tr><tr><td>종합(일반학생)</td><td>2025</td><td>3</td><td>11</td><td>0</td><td>3.92</td><td>자료 없음</td><td>45040</td></tr></tbody></table><h4>해양생명과학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반학생)</td><td>2024</td><td>8</td><td>6.9</td><td>5</td><td>4.31</td><td>4.42</td><td>44766</td></tr><tr><td>교과(일반학생)</td><td>2025</td><td>8</td><td>5.88</td><td>13</td><td>4.4</td><td>4.51</td><td>44937</td></tr><tr><td>교과(일반학생)</td><td>2026</td><td>8</td><td>5.63</td><td>5</td><td>4.27</td><td>4.35</td><td>45138</td></tr><tr><td>종합(일반1-서류)</td><td>2026</td><td>3</td><td>9.67</td><td>1</td><td>자료 없음</td><td>자료 없음</td><td>45259</td></tr><tr><td>종합(일반학생)</td><td>2024</td><td>3</td><td>4.7</td><td>1</td><td>4.88</td><td>6.04</td><td>44874</td></tr><tr><td>종합(일반학생)</td><td>2025</td><td>3</td><td>11.67</td><td>1</td><td>4.45</td><td>4.83</td><td>45071</td></tr></tbody></table><p class="small">2026 남고 4.75 종합 불합격.</p></div><div class="print-university"><h3>경상국립대 통영</h3><p class="small">울산교육청 2028 정리자료: 해양과학대학 교과 일반 수능최저 미적용. 지역인재 자격 및 전공배정 조건은 대학 요강 확인.</p><h4>해양식품생명의학부</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교괴(일반전형)</td><td>2025</td><td>39</td><td>2.85</td><td>67</td><td>6.06</td><td>6.4</td><td>6323</td></tr><tr><td>교괴(일반전형)</td><td>2026</td><td>40</td><td>3.45</td><td>67</td><td>5.7</td><td>6.09</td><td>6572</td></tr><tr><td>종합(일반전형)</td><td>2025</td><td>11</td><td>3.45</td><td>9</td><td>3.81</td><td>5.6</td><td>6404</td></tr><tr><td>종합(일반전형)</td><td>2026</td><td>11</td><td>3.45</td><td>12</td><td>6.32※</td><td>5.05※</td><td>6664</td></tr></tbody></table><h4>해양생명과학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교괴(일반전형)</td><td>2024</td><td>21</td><td>3.24</td><td>47</td><td>6.08</td><td>6.26</td><td>6105</td></tr><tr><td>교괴(일반전형)</td><td>2025</td><td>21</td><td>4.14</td><td>45</td><td>6.09</td><td>6.15</td><td>6321</td></tr><tr><td>교괴(일반전형)</td><td>2026</td><td>22</td><td>5.73</td><td>63</td><td>5.38※</td><td>4.73※</td><td>6570</td></tr><tr><td>종합(일반전형)</td><td>2024</td><td>5</td><td>3.4</td><td>10</td><td>5.06</td><td>6.18</td><td>6202</td></tr><tr><td>종합(일반전형)</td><td>2025</td><td>6</td><td>3.83</td><td>9</td><td>6.88※</td><td>6.77※</td><td>6402</td></tr><tr><td>종합(일반전형)</td><td>2026</td><td>6</td><td>7.33</td><td>8</td><td>4.05</td><td>6.05</td><td>6662</td></tr></tbody></table><p class="small">2026 남고 6.50·여고 6.72 해양식품생명의학부 교과 충원합격.</p></div><div class="print-university"><h3>국립공주대</h3><p class="small">2028 모집단위 및 전형조건 확인 필요. 2026 교과 일반 충원합격 사례 있음.</p><h4>수산생명의학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반전형)</td><td>2024</td><td>13</td><td>7.5</td><td>28</td><td>5.45</td><td>5.94</td><td>12727</td></tr><tr><td>교과(일반전형)</td><td>2025</td><td>11</td><td>10</td><td>33</td><td>5.51</td><td>5.61</td><td>12934</td></tr><tr><td>교과(일반전형)</td><td>2026</td><td>12</td><td>12.25</td><td>34</td><td>4.84</td><td>4.92</td><td>13197</td></tr><tr><td>종합(일반전형)</td><td>2024</td><td>5</td><td>8.6</td><td>2</td><td>5.71</td><td>6.44</td><td>12850</td></tr><tr><td>종합(일반전형)</td><td>2025</td><td>5</td><td>9.6</td><td>17</td><td>5.31</td><td>5.53</td><td>13113</td></tr><tr><td>종합(일반전형)</td><td>2026</td><td>6</td><td>7.5</td><td>20</td><td>5.2</td><td>5.63</td><td>13321</td></tr></tbody></table><p class="small">2026 남고 4.75 교과 일반 충원합격.</p></div><div class="print-university"><h3>국립군산대</h3><p class="small">2028 모집단위 및 전형조건 확인 필요.</p><h4>수산생명의학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반전형)</td><td>2024</td><td>15</td><td>6.1</td><td>47</td><td>4.72</td><td>4.74</td><td>13497</td></tr><tr><td>교과(일반전형)</td><td>2025</td><td>15</td><td>5.7</td><td>27</td><td>4.27</td><td>4.67</td><td>13627</td></tr><tr><td>교과(일반전형)</td><td>2026</td><td>15</td><td>5.27</td><td>47</td><td>4.32</td><td>4.51</td><td>13753</td></tr><tr><td>종합(새만금인재)</td><td>2024</td><td>7</td><td>7.4</td><td>10</td><td>4.68</td><td>4.74</td><td>13585</td></tr><tr><td>종합(일반학생)</td><td>2025</td><td>8</td><td>5.1</td><td>14</td><td>5.64</td><td>5.9</td><td>13711</td></tr><tr><td>종합(일반학생)</td><td>2026</td><td>8</td><td>6</td><td>6</td><td>4.98</td><td>5.43</td><td>13838</td></tr></tbody></table><h4>해양생명과학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반전형)</td><td>2024</td><td>10</td><td>3</td><td>20</td><td>5.77</td><td>5.96</td><td>13519</td></tr><tr><td>교과(일반전형)</td><td>2025</td><td>10</td><td>4.3</td><td>22</td><td>4.92</td><td>5.25</td><td>13648</td></tr><tr><td>교과(일반전형)</td><td>2026</td><td>11</td><td>4.82</td><td>26</td><td>5.03</td><td>5.43</td><td>13774</td></tr><tr><td>종합(새만금인재)</td><td>2024</td><td>6</td><td>2.3</td><td>7</td><td>6.56</td><td>6.76</td><td>13606</td></tr><tr><td>종합(일반학생)</td><td>2025</td><td>5</td><td>5</td><td>20</td><td>7.45</td><td>자료 없음</td><td>13732</td></tr><tr><td>종합(일반학생)</td><td>2026</td><td>5</td><td>6.6</td><td>7</td><td>5.42</td><td>6.3</td><td>13860</td></tr></tbody></table><p class="small">직접 사례 미확인.</p></div><div class="print-university"><h3>국립목포대</h3><p class="small">2028 모집단위 및 전형조건 확인 필요.</p><h4>수산생명의학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(교과일반)</td><td>2024</td><td>15</td><td>6.2</td><td>49</td><td>5.038344706907693</td><td>5.35</td><td>14203</td></tr><tr><td>교과(교과일반)</td><td>2025</td><td>12</td><td>7</td><td>41</td><td>4.91</td><td>5.22</td><td>14270</td></tr><tr><td>교과(교과일반)</td><td>2026</td><td>13</td><td>5.54</td><td>43</td><td>5</td><td>5.31</td><td>14370</td></tr><tr><td>종합(일반전형)</td><td>2025</td><td>4</td><td>6.75</td><td>15</td><td>5.57</td><td>자료 없음</td><td>14330</td></tr><tr><td>종합(일반전형)</td><td>2026</td><td>4</td><td>6.25</td><td>5</td><td>5.73</td><td>6.04</td><td>14442</td></tr></tbody></table><p class="small">직접 사례 미확인.</p></div><div class="print-university"><h3>강릉원주대(과거 명칭)</h3><p class="small">과거 입결의 대학명 기준. 통합·개편 이후 2028 대학명·모집단위·전형조건 확인 필요.</p><h4>수산생명의학과</h4><table><thead><tr><th>전형</th><th>연도</th><th>모집</th><th>경쟁률</th><th>충원</th><th>50%</th><th>70%</th><th>행</th></tr></thead><tbody><tr><td>교과(일반교과)</td><td>2026</td><td>9</td><td>8.22</td><td>4</td><td>3.93</td><td>4.22</td><td>11978</td></tr><tr><td>교과(해람교과)</td><td>2024</td><td>12</td><td>7.08</td><td>35</td><td>5.1</td><td>5.17</td><td>11721</td></tr><tr><td>교과(해람교과)</td><td>2025</td><td>11</td><td>7.27</td><td>20</td><td>3.71</td><td>4.63</td><td>11866</td></tr><tr><td>종합(미래인재서류)</td><td>2026</td><td>6</td><td>5.17</td><td>2</td><td>4.59</td><td>4.79</td><td>12077</td></tr><tr><td>종합(해람인재)</td><td>2024</td><td>6</td><td>4.67</td><td>11</td><td>4.93</td><td>4.93</td><td>11790</td></tr><tr><td>종합(해람인재)</td><td>2025</td><td>6</td><td>6</td><td>6</td><td>5.09</td><td>5.18</td><td>11936</td></tr></tbody></table><p class="small">직접 사례 미확인.</p></div></div></section></main>
+
+<footer>
+  <div class="wrap">
+    <h3>근거자료와 기준일</h3>
+    <ul>
+      <li>윤대한 학교생활기록부(2026.12.9. 출력, 2학년 1학기까지) · 진로진학 맞춤형 컨설팅 상담카드</li>
+      <li>대학어디가 2023~2026 수시입결자료(남악고 김현석 정리본) — '대학자료' 시트, 과거 9등급제 최종 등록자 기준</li>
+      <li>2024이후 여고·남고 내신별 수시 합불 통합(창원 지역 일반고 졸업생, 2024~2026)</li>
+      <li>내신 5등급 → 9등급 변환 비교(부산교육청 학력개발원 조견표, 경기진학지도협의회 표)</li>
+      <li>울산진로진학지원센터 「2028 대입전형 깔끔정리」 — 부경대 교과 전형방법·수능최저, 2028 대입 일정</li>
+      <li>2028학년도 권역별 대학별 권장과목</li>
+      <li>대학별 2028 시행계획·최종 모집요강 추가 확인 필요</li>
+    </ul>
+    <p style="margin-top:12px">이 보고서의 모든 판단은 상담용이며 실제 합격을 보장하지 않습니다. 대학별 전형조건은 지원학년도 <b>최종 모집요강</b>으로 반드시 다시 확인해 주세요. · 작성 기준일 2026.12.11. · 학생·보호자 개인 배부용(공개 게시 금지).</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var NS="http://www.w3.org/2000/svg";
+var C={ink:"#0F2A3D",ink2:"#3B5264",mute:"#6B7A86",buoy:"#E4572E",kelp:"#2E7D67",amber:"#C98E12",sea:"#2A6F97",line:"#D6CBB4",paper2:"#E9E1CF"};
+function toast(t){var el=$("#toast");el.textContent=t;el.classList.add("show");setTimeout(function(){el.classList.remove("show")},1800)}
+function svg(w,h,inner,label){return '<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+(label||"그래프")+'">'+inner+'</svg>'}
+function f2(n){return (Math.round(n*100)/100).toFixed(2)}
+function cw(el){var w=el.clientWidth||el.parentNode.clientWidth||360;return Math.max(300,Math.round(w))}
+/* rows: [label,value,color,valueText,bgValue] ; opts:{min,max,zero,unit} */
+function hbars(el,rows,o){
+  var W=cw(el),narrow=W<560,L=narrow?8:Math.min(230,W*0.32),R=narrow?58:70,rh=narrow?50:34,T=o.top||6,H=T+rows.length*rh+(o.axis?26:8);
+  var x=function(v){return L+(v-o.min)/(o.max-o.min)*(W-L-R)};var s=o.pre?o.pre(x,T,H,rh):"";
+  if(o.axis){o.axis.forEach(function(g){s+='<line x1="'+x(g)+'" x2="'+x(g)+'" y1="'+(T-2)+'" y2="'+(H-22)+'" stroke="#D6CBB4"/><text x="'+x(g)+'" y="'+(H-6)+'" text-anchor="middle" font-size="12" fill="#6B7A86">'+g+(o.unit||"")+'</text>'})}
+  var z=o.zero!==undefined?x(o.zero):L;if(o.zero!==undefined)s+='<line x1="'+z+'" x2="'+z+'" y1="'+T+'" y2="'+(T+rows.length*rh)+'" stroke="#0F2A3D"/>';
+  rows.forEach(function(r,i){var y=T+i*rh;var by=narrow?y+22:y+6;var lab=narrow?'<text x="'+L+'" y="'+(y+16)+'" font-size="13.5" font-weight="700" fill="'+(r[5]||"#0F2A3D")+'">'+r[0]+'</text>':'<text x="'+(L-10)+'" y="'+(by+15)+'" text-anchor="end" font-size="13.5" font-weight="700" fill="'+(r[5]||"#0F2A3D")+'">'+r[0]+'</text>';s+=lab;
+    if(o.dot){s+='<line x1="'+L+'" x2="'+x(r[1])+'" y1="'+(by+10)+'" y2="'+(by+10)+'" stroke="'+r[2]+'" stroke-opacity=".35" stroke-width="2"/><circle cx="'+x(r[1])+'" cy="'+(by+10)+'" r="7" fill="'+r[2]+'"/><text x="'+(x(r[1])+11)+'" y="'+(by+15)+'" font-size="13" font-weight="800" fill="'+r[2]+'">'+r[3]+'</text>';return}
+    if(r[4]!==undefined)s+='<rect x="'+L+'" y="'+by+'" width="'+(x(r[4])-L)+'" height="20" fill="#E9E1CF" stroke="#D6CBB4"/>';
+    var a=Math.min(z,x(r[1])),w=Math.abs(x(r[1])-z);s+='<rect x="'+a+'" y="'+by+'" width="'+w+'" height="20" fill="'+r[2]+'"/>';
+    var neg=r[1]<(o.zero||0);var tx=!neg?Math.max(x(r[1]),r[4]!==undefined?x(r[4]):0)+6:(narrow?z+6:a-6);s+='<text x="'+tx+'" y="'+(by+15)+'" text-anchor="'+(!neg||narrow?"start":"end")+'" font-size="13" font-weight="800" fill="'+(r[5]||r[2])+'">'+r[3]+'</text>'});
+  el.innerHTML=svg(W,H,s,o.label||"그래프")+(o.after||"");
+}
+
+
+/* ===== 5->9 tables ===== */
+var BUSAN=[1.28,1.28,1.28,1.28,1.38,1.43,1.45,1.45,1.47,1.49,1.55,1.57,1.59,1.60,1.63,1.66,1.68,1.69,1.71,1.75,1.77,1.79,1.83,1.86,1.87,1.92,1.94,1.97,1.98,2.01,2.02,2.03,2.05,2.07,2.08,2.10,2.12,2.14,2.18,2.19,2.20,2.22,2.25,2.26,2.30,2.31,2.32,2.34,2.36,2.38,2.39,2.40,2.42,2.44,2.45,2.48,2.50,2.51,2.53,2.55,2.57,2.59,2.61,2.63,2.63,2.64,2.66,2.67,2.70,2.71,2.73,2.75,2.76,2.79,2.81,2.83,2.84,2.86,2.89,2.91,2.93,2.95,2.97,2.98,3.01,3.02,3.04,3.06,3.08,3.09,3.11,3.12,3.14,3.16,3.19,3.20,3.22,3.24,3.25,3.26,3.30,3.31,3.32,3.34,3.36,3.38,3.39,3.41,3.43,3.44,3.46,3.48,3.50,3.52,3.54,3.56,3.58,3.60,3.61,3.63,3.64,3.66,3.68,3.69,3.71,3.73,3.75,3.76,3.78,3.80,3.81,3.83,3.85,3.87,3.88,3.90,3.93,3.96,3.98,4.00,4.01,4.03,4.05,4.07,4.09,4.10,4.11,4.14,4.15,4.17,4.18,4.20,4.21,4.23,4.25,4.26,4.28,4.30,4.32,4.34,4.36,4.38,4.39,4.41,4.43,4.43,4.45,4.47,4.48,4.49,4.51,4.53,4.55,4.57,4.58,4.60,4.61,4.63,4.64,4.66,4.67,4.69,4.70,4.72,4.74,4.76,4.77,4.79,4.81,4.83,4.85,4.86,4.88,4.90,4.91,4.93,4.95,4.97,4.98,5.00,5.03,5.05,5.05,5.07,5.10,5.11,5.12,5.13,5.15,5.17,5.19,5.20,5.22,5.23,5.25,5.27,5.30,5.31,5.33,5.35,5.36,5.38,5.40,5.42,5.44,5.46,5.48,5.50,5.51,5.53,5.54,5.55,5.56,5.58,5.60,5.61,5.63,5.65,5.67,5.68,5.70,5.72,5.74,5.75,5.77,5.79,5.81,5.82,5.83,5.85,5.87,5.89,5.90,5.91,5.93,5.94,5.95,5.96,5.99,6.00,6.02,6.03,6.05,6.07,6.09,6.10,6.12,6.14,6.16,6.17,6.19,6.21,6.22,6.24,6.26,6.28,6.30,6.31,6.33,6.35,6.36,6.38,6.39,6.40,6.42,6.43,6.46,6.48,6.50,6.52,6.53,6.55,6.57,6.59,6.60,6.61,6.64,6.66,6.66,6.68,6.71,6.73,6.73,6.77,6.79,6.80,6.82,6.84,6.86,6.88,6.89,6.91,6.92,6.95,6.97,6.98,6.99,7.01,7.02,7.05,7.06,7.08,7.10,7.11,7.12,7.14,7.16,7.18,7.19,7.21,7.23,7.25,7.27,7.28,7.30,7.31,7.33,7.35,7.36,7.37,7.40,7.41,7.42,7.44,7.46,7.47,7.49,7.50,7.51,7.53,7.54,7.56,7.57,7.60,7.61,7.62,7.63,7.65,7.66,7.68,7.70,7.71,7.73,7.75,7.77,7.78,7.80,7.82,7.84,7.84,7.87,7.88,7.89,7.92,7.93,7.96,7.98,7.99,8.01,8.05,8.07,8.08,8.10,8.12,8.14,8.15,8.18,8.19,8.22,8.23,8.27,8.28,8.32,8.32,8.36,8.44,8.55,8.56,8.56,8.56,9.00];
+var GG=[[1.00,1.24],[1.05,1.24],[1.10,1.39],[1.15,1.51],[1.20,1.60],[1.25,1.70],[1.30,1.80],[1.333,1.90],[1.5,2.20],[1.667,2.49],[1.833,2.77],[2.0,3.11],[2.167,3.37],[2.333,3.63],[2.5,3.90],[2.667,4.15],[2.833,4.41],[3.0,4.72],[3.167,4.98],[3.333,5.20],[3.5,5.43],[3.667,5.68],[3.833,5.90],[4.0,6.21],[4.167,6.46],[4.333,6.69],[4.5,6.93],[4.667,7.19],[4.833,7.51],[5.0,8.97]];
+function interp(p,x){if(x<=p[0][0])return p[0][1];for(var i=0;i<p.length-1;i++){if(x>=p[i][0]&&x<=p[i+1][0]){return p[i][1]+(p[i+1][1]-p[i][1])*(x-p[i][0])/(p[i+1][0]-p[i][0])}}return p[p.length-1][1]}
+var PB=BUSAN.map(function(v,i){return [1+i/100,v]});
+function to9(x){var b=interp(PB,x),g=interp(GG,x);return {b:b,g:g,a:(b+g)/2}}
+
+/* ===== NAV progress & active ===== */
+var links=$$("#navscroll a");
+function onScroll(){
+  var h=document.documentElement;var p=h.scrollTop/(h.scrollHeight-h.clientHeight);$("#prog").style.width=(p*100)+"%";
+  var cur=null;links.forEach(function(a){var s=$(a.getAttribute("href"));if(s&&s.getBoundingClientRect().top<120)cur=a});
+  links.forEach(function(a){a.classList.toggle("on",a===cur)});
+  if(cur){var ns=$("#navscroll");var l=cur.offsetLeft-ns.clientWidth/2+cur.clientWidth/2;if(Math.abs(ns.scrollLeft-l)>40)ns.scrollLeft=l}
+}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+/* reveal */
+var rv=$$(".reveal");
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});rv.forEach(function(e){io.observe(e)})}else{rv.forEach(function(e){e.classList.add("in")})}
+
+/* ===== UNIVERSITY DATA ===== */
+var CAT={c:["희망 대학",C.buoy],u:["희망 대학",C.buoy],m:["추가 탐색 대학",C.kelp],e:["추가 탐색 대학",C.kelp]};
+var UNIS=[{"id": "pknu", "name": "국립부경대", "city": "부산", "lon": 129.1, "lat": 35.13, "cat": "c", "wish": "1지망", "units": [{"n": "수산생명의학과", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(교과성적)", "2024", "11", "9", "2", "2", "9", "14839"], ["교과(교과성적)", "2025", "5", "6.2", "2.13", "2.16", "6", "15014"], ["교과(교과성적)", "2026", "5", "5", "1.92", "2.06", "8", "15252"], ["교과(지역혁신인재)", "2024", "5", "5", "3", "3", "3", "14898"], ["교과(지역혁신인재)", "2025", "4", "8.5", "2.22", "자료 없음", "4", "15129"], ["교과(지역혁신인재)", "2026", "4", "6.25", "2.15", "2.26", "10", "15413"], ["종합(학교생활)", "2024", "6", "15", "3", "3", "4", "14955"], ["종합(학교생활)", "2025", "3", "16.67", "3.32", "자료 없음", "2", "15188"], ["종합(학교생활)", "2026", "3", "17.67", "자료 없음", "자료 없음", "0", "15472"]]}, {"n": "수산생명과학부", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(교과성적)", "2024", "32", "5", "4", "4", "50", "14838"], ["교과(교과성적)", "2025", "20", "5.8", "3.44", "3.65", "35", "15013"], ["교과(교과성적)", "2026", "20", "5.15", "3.41", "3.53", "25", "15251"], ["교과(지역혁신인재)", "2024", "12", "7", "4", "4", "18", "14897"], ["교과(지역혁신인재)", "2025", "12", "6.33", "3.75", "3.84", "27", "15128"], ["교과(지역혁신인재)", "2026", "12", "7.33", "3.42", "3.54", "13", "15412"], ["종합(학교생활)", "2024", "18", "10", "4", "4", "6", "14954"], ["종합(학교생활)", "2025", "6", "10.83", "3.68", "4", "8", "15187"], ["종합(학교생활)", "2026", "6", "14.5", "3.86", "4.06", "2", "15471"]]}, {"n": "해양학전공", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(교과성적)", "2024", "18", "7", "4", "4", "20", "14864"], ["교과(교과성적)", "2025", "9", "6.11", "3.45", "3.83", "12", "15041"], ["교과(교과성적)", "2026", "9", "5.89", "3.49", "3.61", "17", "15279"], ["교과(지역혁신인재)", "2024", "5", "7", "4", "4", "11", "14922"], ["교과(지역혁신인재)", "2025", "4", "8.75", "3.55", "자료 없음", "7", "15152"], ["교과(지역혁신인재)", "2026", "4", "7.5", "3.69", "3.73", "5", "15436"], ["종합(학교생활)", "2024", "6", "11", "4", "4", "4", "14978"], ["종합(학교생활)", "2025", "4", "12", "3.82", "자료 없음", "7", "15215"], ["종합(학교생활)", "2026", "4", "12.5", "3.94", "3.96", "5", "15499"]]}, {"n": "수산과학대학자유전공학부", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(교과성적)", "2025", "43", "6.77", "3.6", "3.82", "43", "15012"], ["교과(교과성적)", "2026", "43", "6.53", "3.43", "3.49", "54", "15250"], ["종합(학교생활)", "2025", "12", "12.33", "3.76", "3.86", "4", "15186"], ["종합(학교생활)", "2026", "12", "12.83", "3.72", "3.77", "10", "15470"]]}], "rule": "교육청 2028 시행계획 정리 기준: 교과성적우수인재·지역혁신인재 교과 90%+출결 10%, 자연계열 수학 포함 2합 8. 백경인재 자연계열 수학 포함 2합 7. 모집단위·지역 자격 및 탐구 반영은 대학 최종 요강 확인.", "senior": "2024 남고 4.27 교과 불합격, 2025 여고 2.47 지역혁신 합격, 2026 여고 4.18 수산생명과학부 교과 불합격."}, {"id": "jnu", "name": "전남대 여수", "city": "여수", "lon": 127.66, "lat": 34.76, "cat": "c", "wish": "2지망", "units": [{"n": "수산생명의학과", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(일반)", "2024", "14", "6.7", "3.9", "4.4", "32", "43096"], ["교과(일반)", "2025", "12", "4.8", "4.63", "5.31", "12", "43172"], ["교과(일반)", "2026", "12", "9.08", "4.3", "4.4", "10", "43224"], ["종합(고교생활Ⅱ)", "2024", "8", "8", "4.04", "4.15", "9", "43145"], ["종합(고교생활Ⅱ)", "2025", "5", "12.6", "4.54", "4.56", "13", "43206"], ["종합(고교생활Ⅱ)", "2026", "5", "9.2", "4.48", "4.51", "8", "43261"]]}, {"n": "스마트수산자원관리학과", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(일반)", "2024", "13", "1.8", "5.91", "6.36", "9", "43097"], ["교과(일반)", "2025", "19", "2.1", "6.24", "6.56", "17", "43173"], ["교과(일반)", "2026", "19", "2.26", "5.89", "6.17", "23", "43225"], ["종합(고교생활Ⅱ)", "2024", "17", "0.5", "자료 없음", "자료 없음", "자료 없음", "43146"], ["종합(고교생활Ⅱ)", "2025", "9", "1.9", "6.45", "7.03", "7", "43207"], ["종합(고교생활Ⅱ)", "2026", "10", "1", "6.58", "6.73", "0", "43262"]]}, {"n": "해양수산광역", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(일반)", "2025", "61", "3.1", "5.85", "7.47", "120", "43178"], ["교과(일반)", "2026", "61", "4.15", "5.24", "5.59", "96", "43230"], ["종합(고교생활Ⅱ)", "2025", "24", "2.1", "6.36", "6.75", "23", "43211"], ["종합(고교생활Ⅱ)", "2026", "24", "1.79", "5.75", "6.01", "19", "43266"]]}], "rule": "2026 교과 일반 수산생명의학과 2합 8, 종합 고교생활우수자Ⅱ 수능최저 미적용(학교 지원자료). 2028 기준은 대학 원문·최종 요강 확인.", "senior": "2026 남고 4.75 교과 최저 미충족, 학종 충원합격 기록(동일 학생 확정 불가)."}, {"id": "jeju", "name": "제주대", "city": "제주", "lon": 126.53, "lat": 33.45, "cat": "c", "wish": "3지망", "units": [{"n": "수산생명의학과", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(일반학생)", "2024", "13", "4.5", "자료 없음", "4.02", "22", "44740"], ["교과(일반학생)", "2025", "12", "5.5", "4.22", "4.24", "18", "44906"], ["교과(일반학생)", "2026", "12", "4.67", "4.04", "4.08", "16", "45105"], ["종합(일반1-서류)", "2026", "3", "9.33", "자료 없음", "자료 없음", "3", "45236"], ["종합(일반학생)", "2024", "3", "8.7", "4.82", "4.82", "0", "44852"], ["종합(일반학생)", "2025", "3", "11", "3.92", "자료 없음", "0", "45040"]]}, {"n": "해양생명과학과", "cat": "c", "cat2": "희망 학과 검토", "rows": [["교과(일반학생)", "2024", "8", "6.9", "4.31", "4.42", "5", "44766"], ["교과(일반학생)", "2025", "8", "5.88", "4.4", "4.51", "13", "44937"], ["교과(일반학생)", "2026", "8", "5.63", "4.27", "4.35", "5", "45138"], ["종합(일반1-서류)", "2026", "3", "9.67", "자료 없음", "자료 없음", "1", "45259"], ["종합(일반학생)", "2024", "3", "4.7", "4.88", "6.04", "1", "44874"], ["종합(일반학생)", "2025", "3", "11.67", "4.45", "4.83", "1", "45071"]]}], "rule": "2028 전형별 수능최저·서류·면접은 공식 최종 요강 확인 필요.", "senior": "2026 남고 4.75 종합 불합격."}, {"id": "gnu", "name": "경상국립대 통영", "city": "통영", "lon": 128.43, "lat": 34.85, "cat": "m", "wish": "추천", "units": [{"n": "해양식품생명의학부", "cat": "m", "cat2": "관련 후보", "rows": [["교괴(일반전형)", "2025", "39", "2.85", "6.06", "6.4", "67", "6323"], ["교괴(일반전형)", "2026", "40", "3.45", "5.7", "6.09", "67", "6572"], ["종합(일반전형)", "2025", "11", "3.45", "3.81", "5.6", "9", "6404"], ["종합(일반전형)", "2026", "11", "3.45", "6.32※", "5.05※", "12", "6664"]]}, {"n": "해양생명과학과", "cat": "m", "cat2": "관련 후보", "rows": [["교괴(일반전형)", "2024", "21", "3.24", "6.08", "6.26", "47", "6105"], ["교괴(일반전형)", "2025", "21", "4.14", "6.09", "6.15", "45", "6321"], ["교괴(일반전형)", "2026", "22", "5.73", "5.38※", "4.73※", "63", "6570"], ["종합(일반전형)", "2024", "5", "3.4", "5.06", "6.18", "10", "6202"], ["종합(일반전형)", "2025", "6", "3.83", "6.88※", "6.77※", "9", "6402"], ["종합(일반전형)", "2026", "6", "7.33", "4.05", "6.05", "8", "6662"]]}], "rule": "울산교육청 2028 정리자료: 해양과학대학 교과 일반 수능최저 미적용. 지역인재 자격 및 전공배정 조건은 대학 요강 확인.", "senior": "2026 남고 6.50·여고 6.72 해양식품생명의학부 교과 충원합격."}, {"id": "kongju", "name": "국립공주대", "city": "예산", "lon": 126.85, "lat": 36.68, "cat": "m", "wish": "추천", "units": [{"n": "수산생명의학과", "cat": "m", "cat2": "관련 후보", "rows": [["교과(일반전형)", "2024", "13", "7.5", "5.45", "5.94", "28", "12727"], ["교과(일반전형)", "2025", "11", "10", "5.51", "5.61", "33", "12934"], ["교과(일반전형)", "2026", "12", "12.25", "4.84", "4.92", "34", "13197"], ["종합(일반전형)", "2024", "5", "8.6", "5.71", "6.44", "2", "12850"], ["종합(일반전형)", "2025", "5", "9.6", "5.31", "5.53", "17", "13113"], ["종합(일반전형)", "2026", "6", "7.5", "5.2", "5.63", "20", "13321"]]}], "rule": "2028 모집단위 및 전형조건 확인 필요. 2026 교과 일반 충원합격 사례 있음.", "senior": "2026 남고 4.75 교과 일반 충원합격."}, {"id": "kunsan", "name": "국립군산대", "city": "군산", "lon": 126.71, "lat": 35.97, "cat": "m", "wish": "추천", "units": [{"n": "수산생명의학과", "cat": "m", "cat2": "관련 후보", "rows": [["교과(일반전형)", "2024", "15", "6.1", "4.72", "4.74", "47", "13497"], ["교과(일반전형)", "2025", "15", "5.7", "4.27", "4.67", "27", "13627"], ["교과(일반전형)", "2026", "15", "5.27", "4.32", "4.51", "47", "13753"], ["종합(새만금인재)", "2024", "7", "7.4", "4.68", "4.74", "10", "13585"], ["종합(일반학생)", "2025", "8", "5.1", "5.64", "5.9", "14", "13711"], ["종합(일반학생)", "2026", "8", "6", "4.98", "5.43", "6", "13838"]]}, {"n": "해양생명과학과", "cat": "m", "cat2": "관련 후보", "rows": [["교과(일반전형)", "2024", "10", "3", "5.77", "5.96", "20", "13519"], ["교과(일반전형)", "2025", "10", "4.3", "4.92", "5.25", "22", "13648"], ["교과(일반전형)", "2026", "11", "4.82", "5.03", "5.43", "26", "13774"], ["종합(새만금인재)", "2024", "6", "2.3", "6.56", "6.76", "7", "13606"], ["종합(일반학생)", "2025", "5", "5", "7.45", "자료 없음", "20", "13732"], ["종합(일반학생)", "2026", "5", "6.6", "5.42", "6.3", "7", "13860"]]}], "rule": "2028 모집단위 및 전형조건 확인 필요.", "senior": "직접 사례 미확인."}, {"id": "mokpo", "name": "국립목포대", "city": "무안", "lon": 126.39, "lat": 34.81, "cat": "m", "wish": "추천", "units": [{"n": "수산생명의학과", "cat": "m", "cat2": "관련 후보", "rows": [["교과(교과일반)", "2024", "15", "6.2", "5.038344706907693", "5.35", "49", "14203"], ["교과(교과일반)", "2025", "12", "7", "4.91", "5.22", "41", "14270"], ["교과(교과일반)", "2026", "13", "5.54", "5", "5.31", "43", "14370"], ["종합(일반전형)", "2025", "4", "6.75", "5.57", "자료 없음", "15", "14330"], ["종합(일반전형)", "2026", "4", "6.25", "5.73", "6.04", "5", "14442"]]}], "rule": "2028 모집단위 및 전형조건 확인 필요.", "senior": "직접 사례 미확인."}, {"id": "gw", "name": "강릉원주대(과거 명칭)", "city": "강릉", "lon": 128.9, "lat": 37.75, "cat": "m", "wish": "추천", "units": [{"n": "수산생명의학과", "cat": "m", "cat2": "관련 후보", "rows": [["교과(일반교과)", "2026", "9", "8.22", "3.93", "4.22", "4", "11978"], ["교과(해람교과)", "2024", "12", "7.08", "5.1", "5.17", "35", "11721"], ["교과(해람교과)", "2025", "11", "7.27", "3.71", "4.63", "20", "11866"], ["종합(미래인재서류)", "2026", "6", "5.17", "4.59", "4.79", "2", "12077"], ["종합(해람인재)", "2024", "6", "4.67", "4.93", "4.93", "11", "11790"], ["종합(해람인재)", "2025", "6", "6", "5.09", "5.18", "6", "11936"]]}], "rule": "과거 입결의 대학명 기준. 통합·개편 이후 2028 대학명·모집단위·전형조건 확인 필요.", "senior": "직접 사례 미확인."}];
+var HOME={name:"김해 (출발지)",lon:128.88,lat:35.23};
+
+/* ===== MAP ===== */
+function proj(lon,lat){return [40+(lon-125.8)*80, 20+(38.7-lat)*80]}
+var OUT=[[126.1,37.7],[126.65,37.2],[126.5,36.7],[126.35,36.2],[126.55,35.6],[126.35,35.1],[126.3,34.6],[126.6,34.35],[127.1,34.5],[127.6,34.65],[128.05,34.85],[128.6,34.75],[129.0,35.05],[129.35,35.35],[129.5,35.9],[129.4,36.5],[129.42,37.1],[129.05,37.65],[128.6,38.15],[128.35,38.6],[127.6,38.3],[126.8,37.95]];
+function drawMap(){
+  var s='<defs><pattern id="mg" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#2A6F97" stroke-opacity=".12"/></pattern></defs>';
+  s+='<rect width="400" height="480" fill="url(#mg)"/>';
+  var d=OUT.map(function(p,i){var q=proj(p[0],p[1]);return (i?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1)}).join(" ")+"Z";
+  s+='<path d="'+d+'" fill="#F3EEE3" stroke="#0F2A3D" stroke-width="2"/>';
+  var j=proj(126.55,33.38);s+='<ellipse cx="'+j[0]+'" cy="'+j[1]+'" rx="34" ry="12" fill="#F3EEE3" stroke="#0F2A3D" stroke-width="2"/>';
+  var h=proj(HOME.lon,HOME.lat);
+  UNIS.forEach(function(u){var p=proj(u.lon,u.lat);var mx=(h[0]+p[0])/2,my=(h[1]+p[1])/2+28;
+    s+='<path class="route" data-id="'+u.id+'" d="M'+h[0]+' '+h[1]+' Q'+mx+' '+my+' '+p[0]+' '+p[1]+'" fill="none" stroke="'+CAT[u.cat][1]+'" stroke-width="1.6" stroke-dasharray="4 4" opacity=".55"/>'});
+  s+='<circle cx="'+h[0]+'" cy="'+h[1]+'" r="8" fill="#fff" stroke="#0F2A3D" stroke-width="3"/><text x="'+(h[0]-10)+'" y="'+(h[1]-10)+'" text-anchor="end" font-size="13" font-weight="800" fill="#0F2A3D">김해</text>';
+  var LB={pknu:[14,22,"start"],gnu:[0,30,"middle"],jnu:[-14,26,"end"]};
+  UNIS.forEach(function(u){var p=proj(u.lon,u.lat);var right=p[0]<300;var lb=LB[u.id];
+    s+='<g class="port" tabindex="0" role="button" aria-label="'+u.name+' 정보 보기" data-id="'+u.id+'"><circle class="ring" cx="'+p[0]+'" cy="'+p[1]+'" r="13" fill="'+CAT[u.cat][1]+'" fill-opacity=".18" stroke="'+CAT[u.cat][1]+'" stroke-width="1.5"/><circle cx="'+p[0]+'" cy="'+p[1]+'" r="7" fill="'+CAT[u.cat][1]+'"/>'+
+    '<text x="'+(lb?p[0]+lb[0]:(right?p[0]+16:p[0]-16))+'" y="'+(lb?p[1]+lb[1]:p[1]+4)+'" text-anchor="'+(lb?lb[2]:(right?"start":"end"))+'" font-size="12.5" font-weight="800" fill="#0F2A3D">'+u.city+(u.wish!=="추천"?' · '+u.wish:'')+'</text>'+
+    '<rect x="'+(p[0]-22)+'" y="'+(p[1]-22)+'" width="44" height="44" fill="transparent"/></g>'});
+  s+='<g transform="translate(350 410)"><circle r="26" fill="#fff" stroke="#0F2A3D"/><path d="M0 -22 L5 0 L0 22 L-5 0Z" fill="#E4572E"/><text y="-30" text-anchor="middle" font-size="11" font-weight="800">N</text></g>';
+  $("#map").innerHTML=s;
+  $$(".port").forEach(function(g){g.addEventListener("click",function(){selectUni(g.getAttribute("data-id"))});g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();selectUni(g.getAttribute("data-id"))}})});
+}
+function selectUni(id){
+  var u=UNIS.filter(function(x){return x.id===id})[0];if(!u)return;
+  $$(".port").forEach(function(g){g.classList.toggle("sel",g.getAttribute("data-id")===id)});
+  $$(".route").forEach(function(r){var on=r.getAttribute("data-id")===id;r.setAttribute("opacity",on?"1":".25");r.setAttribute("stroke-width",on?"3":"1.4")});
+  var h='<div class="small mute">'+u.city+' · '+(u.wish==="추천"?"추가 검토 대학":"희망 "+u.wish)+'</div><h3>'+u.name+'</h3><div class="unitlist">';
+  u.units.forEach(function(un){
+    h+='<div class="unit"><h4>'+un.n+' <span class="tag" style="color:'+CAT[un.cat][1]+'">'+un.cat2+'</span></h4><div class="tscroll"><table><tr><th class="l">전형</th><th>연도</th><th>인원</th><th>경쟁률</th><th>50%</th><th>70%</th><th>충원</th><th>원자료 행</th></tr>';
+    un.rows.forEach(function(r){h+='<tr><td class="l">'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td>'+r[4]+'</td><td><b>'+r[5]+'</b></td><td>'+r[6]+'</td><td>'+r[7]+'</td></tr>'});
+    h+='</table></div></div>'});
+  h+='</div><div class="note"><b>2028 전형조건</b> '+u.rule+'</div><div class="note warn"><b>선배 기록</b> '+u.senior+'</div><p class="src">입결: 과거 9등급제 최종 등록자 성적 분포(합격선 아님). 모집인원 3~5명 전형은 변동이 클 수 있습니다. ※ 50% cut보다 70% cut이 높은 성적(작은 등급)인 원자료는 확인 전 해석하지 않습니다.</p>';
+  $("#panel").innerHTML=h;
+}
+drawMap();selectUni("jnu");
+
+/* ===== DOT PLOT ===== */
+var DOTD=[["부경대 수산생명의학과",2.06,"c"],["부경대 수산생명과학부",3.53,"c"],["제주대 수산생명의학과",4.08,"u"],["강릉원주대 수산생명의학과",4.22,"u"],["제주대 해양생명과학과",4.35,"u"],["전남대(여수) 수산생명의학과",4.40,"u"],["군산대 수산생명의학과",4.51,"m"],["공주대(예산) 수산생명의학과",4.92,"m"],["목포대 수산생명의학과",5.31,"m"],["전남대(여수) 해양수산광역",5.59,"e"],["경상국립대 해양식품생명의학부",6.09,"e"],["전남대(여수) 스마트수산자원관리",6.17,"e"]];
+function drawDot(){hbars($("#dotplot"),DOTD.map(function(d){return [d[0],d[1],CAT[d[2]][1],d[1].toFixed(2)]}),{min:1,max:7,dot:true,top:30,axis:[1,2,3,4,5,6,7],label:"대학별 2026 교과 70% cut 비교",
+  pre:function(){return ""}})}
+drawDot();
+
+/* ===== SEMESTER CHART ===== */
+(function(){
+  var sem=["1-1","1-2","2-1"],v=[2.83,3.17,2.88],cum=[2.83,3.00,2.96];
+  var W=Math.min(620,cw($("#semchart"))),H=200,L=40,R=24,T=24,B=34;var x=function(i){return L+i*(W-L-R)/2},y=function(g){return T+(g-2.5)/(3.5-2.5)*(H-T-B)};
+  var s="";[2.5,3.0,3.5].forEach(function(g){s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(g)+'" y2="'+y(g)+'" stroke="#D6CBB4"/><text x="'+(L-6)+'" y="'+(y(g)+4)+'" text-anchor="end" font-size="11" fill="#6B7A86">'+g.toFixed(1)+'</text>'});
+  s+='<polyline points="'+cum.map(function(g,i){return x(i)+","+y(g)}).join(" ")+'" fill="none" stroke="#2A6F97" stroke-width="2.5" stroke-dasharray="6 4"/>';
+  s+='<polyline points="'+v.map(function(g,i){return x(i)+","+y(g)}).join(" ")+'" fill="none" stroke="#E4572E" stroke-width="3"/>';
+  v.forEach(function(g,i){s+='<circle cx="'+x(i)+'" cy="'+y(g)+'" r="6" fill="#E4572E"/><text x="'+x(i)+'" y="'+(y(g)-12)+'" text-anchor="middle" font-size="14" font-weight="800" fill="#E4572E">'+g.toFixed(2)+'</text><text x="'+x(i)+'" y="'+(H-10)+'" text-anchor="middle" font-size="12.5" font-weight="700">'+sem[i]+'</text>'});
+  s+='<text x="'+(W-R)+'" y="14" text-anchor="end" font-size="11.5" fill="#3B5264"><tspan fill="#E4572E">━ 학기 평균</tspan>  <tspan fill="#2A6F97">┅ 누적 평균</tspan></text>';
+  $("#semchart").innerHTML=svg(W,H,s,"학기별 내신 추이");
+})();
+
+/* ===== DIFF CHART ===== */
+var DIFF=[
+ [["국어(공통국어1)",-5.2],["수학(공통수학1)",7.9],["영어(공통영어1)",-12.5],["한국사1",1.1],["통합사회1",1.3],["통합과학1",9.2]],
+ [["국어(공통국어2)",-0.1],["수학(공통수학2)",-3.5],["영어(공통영어2)",-10.4],["한국사2",2.2],["통합사회2",-21.0],["통합과학2",7.5]],
+ [["지구과학",13.9],["대수",10.7],["화학",10.2],["생명과학",3.8],["화법과 언어",1.5],["일본어",-0.7],["영어Ⅰ",-25.5]]];
+var DK=2;function drawDiff(k){DK=k;hbars($("#diffchart"),DIFF[k].map(function(r){return [r[0],r[1],r[1]>=0?C.kelp:C.buoy,(r[1]>=0?"+":"")+r[1].toFixed(1)]}),{min:-28,max:16,zero:0,label:"과목평균 대비 원점수 차이"})}
+drawDiff(2);
+$$("#semtabs button").forEach(function(b){b.addEventListener("click",function(){$$("#semtabs button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");drawDiff(+b.getAttribute("data-s"))})});
+
+/* ===== 5->9 SCALE ===== */
+(function(){
+  var r={b:4.95,g:interp(GG,53/18),a:4.95};var W=Math.min(520,cw($("#scale59"))),H=120,L=14,R=14;var x=function(v){return L+(v-1)/8*(W-L-R)};
+  var s='<rect x="'+L+'" y="54" width="'+(W-L-R)+'" height="12" rx="6" fill="#E9E1CF"/>';
+  s+='<rect x="'+x(Math.min(r.b,r.g))+'" y="54" width="'+(x(Math.max(r.b,r.g))-x(Math.min(r.b,r.g)))+'" height="12" fill="#E4572E" opacity=".55"/>';
+  for(var i=1;i<=9;i++)s+='<text x="'+x(i)+'" y="86" text-anchor="middle" font-size="11" fill="#6B7A86">'+i+'</text>';
+  s+='<line x1="'+x(r.g)+'" x2="'+x(r.g)+'" y1="36" y2="70" stroke="#2E7D67" stroke-width="2.5"/><text x="'+(x(r.g)-4)+'" y="30" text-anchor="end" font-size="12" font-weight="800" fill="#2E7D67">경기 '+f2(r.g)+'</text>';
+  s+='<line x1="'+x(r.b)+'" x2="'+x(r.b)+'" y1="36" y2="70" stroke="#2A6F97" stroke-width="2.5"/><text x="'+(x(r.b)+4)+'" y="30" font-size="12" font-weight="800" fill="#2A6F97">부산 '+f2(r.b)+'</text>';
+  s+='<text x="'+x(r.a)+'" y="108" text-anchor="middle" font-size="13" font-weight="800" fill="#E4572E">부산 참고값 '+f2(r.a)+' (9등급 통계 대응)</text>';
+  $("#scale59").innerHTML=svg(W,H,s,"5등급 2.96의 9등급 통계 대응 위치");
+})();
+
+/* ===== SIMULATOR ===== */
+function sim(){
+  var a=+$("#s22").value,ca=+$("#c22").value,b=+$("#s31").value,cb=+$("#c31").value;
+  $("#o22").textContent=a.toFixed(2);$("#oc22").textContent=ca;$("#o31").textContent=b.toFixed(2);$("#oc31").textContent=cb;
+  var cum=(207+a*ca+b*cb)/(70+ca+cb);var r=null;var dlt=2.957-cum;
+  $("#rCum").textContent=cum.toFixed(2);
+  $("#rDelta").textContent=dlt>0.005?"현재보다 "+dlt.toFixed(2)+" 향상":(dlt<-0.005?"현재보다 "+(-dlt).toFixed(2)+" 하락":"현재와 비슷");
+  $("#r9").textContent="5등급";$("#r9r").textContent="누적 가중평균만 표시";
+}
+["#s22","#c22","#s31","#c31"].forEach(function(id){$(id).addEventListener("input",sim)});
+$$("#s4 .chips button[data-p]").forEach(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-p");$("#s22").value=v;$("#s31").value=v;sim()})});
+sim();
+
+/* ===== MOCK CHART ===== */
+(function(){
+  var d=[["국어",7],["수학",4],["영어",8],["한국사",7],["탐구1",7],["탐구2",3]];var W=460,H=240,L=30,T=20,B=34,bw=46;
+  var y=function(g){return T+(g-1)/8*(H-T-B)};var s="";
+  for(var g=1;g<=9;g+=2)s+='<line x1="'+L+'" x2="'+W+'" y1="'+y(g)+'" y2="'+y(g)+'" stroke="rgba(255,255,255,.12)"/><text x="'+(L-6)+'" y="'+(y(g)+4)+'" text-anchor="end" font-size="11" fill="#B8C8D3">'+g+'</text>';
+  d.forEach(function(r,i){var cx=L+20+i*((W-L-20)/6);var good=r[1]<=4;var top=y(r[1]);
+    s+='<rect x="'+cx+'" y="'+T+'" width="'+bw+'" height="'+(top-T)+'" fill="rgba(255,255,255,.06)"/>';
+    s+='<rect x="'+cx+'" y="'+top+'" width="'+bw+'" height="'+(H-B-top)+'" fill="'+(good?"#5FB49C":"#F28A65")+'"/>';
+    s+='<text x="'+(cx+bw/2)+'" y="'+(top-6)+'" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">'+r[1]+'</text><text x="'+(cx+bw/2)+'" y="'+(H-12)+'" text-anchor="middle" font-size="12.5" fill="#EAF1F5">'+r[0]+'</text>'});
+  s+='<text x="'+W+'" y="12" text-anchor="end" font-size="11" fill="#B8C8D3">위로 갈수록 좋은 등급 · 6월=9월 동일 기재</text>';
+  $("#mockchart").innerHTML=svg(W,H,s,"2026 학력평가 등급");
+})();
+
+/* ===== CSAT GAUGE ===== */
+var G={kor:7,math:4,eng:8,soc:7,sci:3},MODE="top1";
+(function(){var labels=[["kor","국어"],["math","수학"],["eng","영어"],["soc","통합사회"],["sci","통합과학"]];
+  $("#gsel").innerHTML=labels.map(function(l){var o="";for(var i=1;i<=9;i++)o+='<option'+(i===G[l[0]]?" selected":"")+'>'+i+'</option>';return '<div><label for="g_'+l[0]+'" style="color:#EAF1F5">'+l[1]+'</label><select id="g_'+l[0]+'" data-k="'+l[0]+'">'+o+'</select></div>'}).join("");
+  $$("#gsel select").forEach(function(s){s.addEventListener("change",function(){G[s.getAttribute("data-k")]=+s.value;rules()})});
+  $$("#tmode button").forEach(function(b){b.addEventListener("click",function(){$$("#tmode button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");MODE=b.getAttribute("data-m");rules()})});
+})();
+function tam(mode){if(mode==="top1")return Math.min(G.soc,G.sci);var a=(G.soc+G.sci)/2;return mode==="avgf"?Math.floor(a):Math.round(a)}
+function best2(vals){vals=vals.slice().sort(function(a,b){return a-b});return vals[0]+vals[1]}
+function rules(){
+  var t1=Math.min(G.soc,G.sci),tm=tam(MODE);
+  var pk=G.math+Math.min(G.kor,G.eng,t1);
+  var jn=best2([G.kor,G.math,G.eng,tm]);
+  var jj=best2([G.kor,G.math,G.eng,tm]);
+  var R=[
+   ["부경대 교과 (2028)","국·수·영·탐(1) 중 수학 포함 2개 합 ≤ 8",pk<=8,"합 "+pk],
+   ["가정 연습: 2합 8(2026 전남대 참고)","국·수·영·탐 중 2개 합 ≤ 8 · 탐구 방식: "+$("#tmode button.on").textContent,jn<=8,"합 "+jn],
+   ["가정 연습: 2합 10","국·수·영·탐 중 2개 합 ≤ 10 (대학 미확정) · 탐구 방식: "+$("#tmode button.on").textContent,jj<=10,"합 "+jj],
+   ["경상국립대 해양식품생명의학부 교과","해양과학대학 수능최저 미적용",null,"없음"],
+   ["학종 전형","2028 대학별 수능최저·면접 여부 확인 필요",null,"확인 필요"]];
+  $("#rules").innerHTML=R.map(function(r){var c=r[2]===null?"na":(r[2]?"ok":"no");var res=r[2]===null?r[3]:(r[2]?"가정 충족":"가정 미충족");return '<div class="rule '+c+'"><div><b>'+r[0]+'</b><div class="small mute">'+r[1]+'</div></div><div class="res">'+res+'<div class="small mute">'+r[3]+'</div></div></div>'}).join("");
+}
+rules();
+
+/* ===== SENIOR CHARTS ===== */
+function drawSen(){
+  hbars($("#typechart"),[["학생부위주(종합)", 23, 23, "23 / 117", 117], ["학생부위주(교과)", 59, 59, "59 / 163", 163], ["학생부위주", 9, 9, "9 / 10", 10], ["논술위주", 1, 1, "1 / 18", 18]].map(function(r){r[2]=C.kelp;return r}),{min:0,max:175,label:"전형별 원서와 합격"});
+  var u=[["경상대학교(진주)", 50, 14], ["창원대학교(창원)", 29, 17], ["부경대학교(부산)", 19, 0], ["경남대학교(마산)", 18, 6], ["영남대학교(경산)", 15, 4], ["경북대학교(대구)", 13, 1], ["한국해양대학교(부산)", 11, 5], ["동아대학교(부산)", 10, 6], ["고신대학교(부산)", 9, 0], ["마산대학교", 6, 6]];
+  hbars($("#unichart"),u.map(function(r){return [r[0],r[2],C.kelp,r[2]+" / "+r[1],r[1],r[2]===0?C.buoy:null]}),{min:0,max:54,label:"대학별 원서와 합격 수",after:'<p class="small mute">초록 = 합격·충원합격 수, 베이지 = 원서 수. 남고, 9등급 전교과 4.40~5.20, 자연계열 원서 기준.</p>'});
+}
+drawSen();
+var rzT;window.addEventListener("resize",function(){clearTimeout(rzT);rzT=setTimeout(function(){drawDot();drawDiff(DK);drawSen()},200)});
+
+/* ===== CASES ===== */
+var CASES=[{"k": "fish pknu", "t": "2024 남고 · 기록 622", "g": "4.27", "sub": "국영수사과 4.44", "apps": [["부경대학교(부산) 수산생명의학과 학생부교과(교과성적우수인재)", "불합격", "f"]], "m": "최종 등록 여부 확인 불가."}, {"k": "gnu", "t": "2024 여고 · 기록 1031", "g": "5.6", "sub": "국영수사과 5.38", "apps": [["경상국립대학교(통영) 해양식품공학과 학생부교과(일반전형)", "합격", "p"]], "m": "최종 등록 여부 확인 불가."}, {"k": "gnu", "t": "2024 남고 · 기록 1289", "g": "6.75", "sub": "국영수사과 6.87", "apps": [["경상국립대학교(통영) 해양환경공학과 학생부교과(일반전형)", "충원합격", "w"]], "m": "최종 등록 여부 확인 불가."}, {"k": "fish pknu", "t": "2025 여고 · 기록 1597", "g": "2.47", "sub": "국영수사과 2.51", "apps": [["국립부경대학교(부산) 수산생명의학과 학생부교과(지역혁신인재)", "합격", "p"]], "m": "최종 등록 여부 확인 불가."}, {"k": "gnu", "t": "2025 여고 · 기록 2944", "g": "7", "sub": "국영수사과 7.07", "apps": [["경상국립대학교(통영) 해양생명과학과 학생부교과(일반전형)", "불합격", "f"]], "m": "최종 등록 여부 확인 불가."}, {"k": "gnu", "t": "2026 남고 · 기록 3179", "g": "5.95", "sub": "국영수사과 5.97", "apps": [["경상국립대학교(통영) 해양생명과학과 학생부교과(일반전형)", "불합격", "f"]], "m": "최종 등록 여부 확인 불가."}, {"k": "gnu", "t": "2026 남고 · 기록 3226", "g": "6.5", "sub": "국영수사과 6.66", "apps": [["경상국립대학교(통영) 해양식품생명의학부 학생부교과(일반전형)", "충원합격", "w"]], "m": "최종 등록 여부 확인 불가."}, {"k": "fish ", "t": "2026 남고 · 기록 3352", "g": "4.75", "sub": "국영수사과 4.76", "apps": [["전남대학교(여수) 수산생명의학과 학생부교과(일반)", "불합격 (최저 미충족)", "f"]], "m": "최종 등록 여부 확인 불가."}, {"k": "fish ", "t": "2026 남고 · 기록 3353", "g": "4.75", "sub": "국영수사과 4.76", "apps": [["전남대학교(여수) 수산생명의학과 학생부종합(고교생활우수자Ⅱ)", "충원합격", "w"]], "m": "최종 등록 여부 확인 불가."}, {"k": "fish ", "t": "2026 남고 · 기록 3356", "g": "4.75", "sub": "국영수사과 4.76", "apps": [["제주대학교(제주) 수산생명의학과 학생부종합(일반학생1(서류형) 전형)", "불합격", "f"]], "m": "최종 등록 여부 확인 불가."}, {"k": "fish ", "t": "2026 남고 · 기록 3357", "g": "4.75", "sub": "국영수사과 4.76", "apps": [["국립공주대학교(예산) 수산생명의학과 학생부교과(일반전형)", "충원합격", "w"]], "m": "최종 등록 여부 확인 불가."}, {"k": "gnu", "t": "2026 여고 · 기록 3916", "g": "6.72", "sub": "국영수사과 6.7", "apps": [["경상국립대학교(통영) 해양식품생명의학부 학생부교과(일반전형)", "충원합격", "w"]], "m": "최종 등록 여부 확인 불가."}, {"k": "fish pknu", "t": "2026 여고 · 기록 3977", "g": "4.18", "sub": "국영수사과 4.04", "apps": [["국립부경대학교(부산) 수산생명과학부(양식응용생명과학전공,자원생물학전공) 학생부교과(교과성적우수인재)", "불합격", "f"]], "m": "최종 등록 여부 확인 불가."}];
+function drawCases(f){
+  $("#cases").innerHTML=CASES.filter(function(c){return f==="all"||c.k.indexOf(f)>=0}).map(function(c){
+    return '<div class="case"><div class="gpa">'+c.g+'</div><h4>'+c.t+'</h4><div class="small mute" style="margin-bottom:6px">9등급 '+c.sub+'</div><ul>'+c.apps.map(function(a){return '<li><span>'+a[0]+'</span><span class="'+(a[2]==="p"?"r-pass":a[2]==="w"?"r-wait":"r-fail")+'">'+a[1]+'</span></li>'}).join("")+'</ul><div class="meaning">'+c.m+'</div></div>'}).join("");
+}
+drawCases("all");
+$$("#casefilter button").forEach(function(b){b.addEventListener("click",function(){$$("#casefilter button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");drawCases(b.getAttribute("data-f"))})});
+
+/* ===== MAJORS ===== */
+var MAJ=[
+ ["해양생태 (자원생물학)","물고기가 어디에, 왜 사는지. 어류학·해양생태학·수산자원학","M10 30 q18-14 36 0 q-18 14 -36 0z M46 30 l10-8 v16z"],
+ ["양식학 (양식응용생명과학)","물고기를 건강하게 키우는 법. 사육 환경·먹이·번식·생리","M8 40 h40 M12 40 v-14 h32 v14 M20 26 v-8 h16 v8"],
+ ["수산생명의학","물고기의 질병·진단·치료·예방. 수산질병관리사 면허","M28 10 v36 M10 28 h36"],
+ ["해양환경","수온·수질·해류·해양오염과 생물의 관계","M6 30 q10-10 20 0 t20 0 M6 40 q10-10 20 0 t20 0"],
+ ["해양바이오","해조류·해양생물로 식품·소재·의약품 개발","M28 48 v-30 M28 26 q-14-4 -14-16 q14 2 14 16 q14-4 14-16 q-14 2 -14 16"]];
+$("#majors").innerHTML=MAJ.map(function(m){return '<div class="major"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="26" fill="#DCEAF3"/><path d="'+m[2]+'" fill="none" stroke="#0F2A3D" stroke-width="3" stroke-linecap="round"/></svg><h4>'+m[0]+'</h4><p>'+m[1]+'</p></div>'}).join("");
+var QZ=[["물고기가 왜 특정 장소에 모이는지 궁금하다",0],["물고기를 건강하게 크게 키우는 방법이 궁금하다",1],["물고기가 병에 걸리는 이유와 치료법이 궁금하다",2],["바닷물의 온도·오염이 생물에 주는 영향이 궁금하다",3],["해양생물로 새로운 제품을 만들고 싶다",4]];
+var QA=[0,0,0,0,0];
+var FIT=[["해양생태",[1,.2,.1,.5,0],"부경대 수산생명과학부(자원생물학), 제주대 해양생명과학과"],["양식학",[.2,1,.4,.2,.2],"부경대 수산생명과학부(양식응용생명과학), 경상국립대 해양생명과학과"],["수산생명의학",[0,.4,1,.2,.1],"부경대·전남대·제주대·군산대·공주대·목포대 수산생명의학과, 경상국립대 해양식품생명의학부"],["해양환경",[.4,.1,.1,1,0],"부경대 해양학전공, 전남대 스마트수산자원관리학과"],["해양바이오",[0,.2,.1,0,1],"부경대 생물공학과·미생물학과, 경상국립대 해양식품공학전공"]];
+function drawQuiz(){
+  $("#quizq").innerHTML=QZ.map(function(q,i){return '<div class="qi"><span>'+q[0]+'</span><span class="likert" data-i="'+i+'">'+[1,2,3].map(function(v){return '<button aria-label="'+v+'점" class="'+(QA[i]===v?"on":"")+'" data-v="'+v+'">'+v+'</button>'}).join("")+'</span></div>'}).join("");
+  $$("#quizq .likert").forEach(function(l){$$("button",l).forEach(function(b){b.addEventListener("click",function(){QA[+l.getAttribute("data-i")]=+b.getAttribute("data-v");drawQuiz()})})});
+  if(QA.some(function(x){return x===0})){ $("#fitbars").innerHTML="";$("#fitmsg").textContent="다섯 문항에 모두 답하면 관심 분야 참고 결과가 표시됩니다.";return;} var sc=FIT.map(function(f){var s=0;for(var i=0;i<5;i++)s+=f[1][i]*QA[i];return s});var mx=Math.max.apply(null,sc);
+  $("#fitbars").innerHTML=FIT.map(function(f,i){return '<div class="fitbar"><span>'+f[0]+'</span><span class="t"><i style="width:'+(sc[i]/mx*100)+'%;background:'+(sc[i]===mx?C.buoy:C.sea)+'"></i></span><span>'+Math.round(sc[i]/mx*100)+'</span></div>'}).join("");
+  var top=FIT[sc.indexOf(mx)];$("#fitmsg").innerHTML="지금 답으로는 <b>"+top[0]+"</b> 쪽 관심이 가장 큽니다. 살펴볼 학과: "+top[2]+". (답에 따라 바뀌는 참고 결과입니다.)";
+}
+drawQuiz();
+
+/* ===== RADAR ===== */
+(function(){
+  var lab=["학업 준비도","탐구의 질","성장성","전공 연결성","자기주도·협업"],val=[1.4,2,null,3,3];var cx=170,cy=150,R=100;var W=340,H=300;
+  function pt(i,r){var a=-Math.PI/2+i*2*Math.PI/5;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
+  var s="";[1,2,3].forEach(function(l){s+='<polygon points="'+[0,1,2,3,4].map(function(i){return pt(i,R*l/3).join(",")}).join(" ")+'" fill="none" stroke="#D6CBB4"/>'});
+  var poly=val.map(function(v,i){return pt(i,R*(v===null?2:v)/3).join(",")}).join(" ");
+  s+='<polygon points="'+poly+'" fill="#2A6F97" fill-opacity=".22" stroke="#2A6F97" stroke-width="2.5"/>';
+  val.forEach(function(v,i){var p=pt(i,R*(v===null?2:v)/3);s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" fill="'+(v===null?"#fff":"#2A6F97")+'" stroke="#2A6F97" stroke-width="2" '+(v===null?'stroke-dasharray="2 2"':'')+'/>';var q=pt(i,R+26);s+='<text x="'+q[0]+'" y="'+(q[1]+4)+'" text-anchor="middle" font-size="12.5" font-weight="800">'+lab[i]+'</text>'});
+  $("#radar").innerHTML=svg(W,H,s,"학생부 다섯 영역 평가");
+})();
+
+/* ===== FLOW ===== */
+(function(){
+  var st=[["관심","바다 생물과 환경이 궁금하다"],["질문","수온이 오르면 물고기 생활은?"],["자료","실제 수온·피해 자료 모으기"],["해석","그래프 + 생명과학 개념으로 설명"],["확장","양식생물 건강관리 방법 탐색"]];
+  var W=900,H=120,bw=160,gap=25;var s="";
+  st.forEach(function(t,i){var x=10+i*(bw+gap);s+='<rect x="'+x+'" y="20" width="'+bw+'" height="80" fill="'+(i===4?"#FBE3D9":"#fff")+'" stroke="#0F2A3D" stroke-width="2"/><text x="'+(x+12)+'" y="46" font-family="Noto Serif KR,serif" font-size="18" font-weight="900" fill="'+(i===4?C.buoy:C.ink)+'">'+(i+1)+". "+t[0]+'</text><foreignObject x="'+(x+10)+'" y="54" width="'+(bw-20)+'" height="44"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:13px;line-height:1.35;color:#3B5264">'+t[1]+'</div></foreignObject>';
+    if(i<4)s+='<path d="M'+(x+bw+3)+' 60 l'+(gap-8)+' 0 m-6 -6 l6 6 l-6 6" fill="none" stroke="#E4572E" stroke-width="2.5"/>'});
+  $("#flow").innerHTML='<div class="tscroll">'+svg(W,H,s,"탐구 성장 단계").replace("<svg ",'<svg style="min-width:640px" ')+'</div>';
+})();
+
+/* ===== INQUIRY LIST ===== */
+var INQ=[
+ ["exp",3,"소금물 농도별 브라인쉬림프 부화 수","생명과학·양식","1주","대표 탐구 ①. 아래 상세 안내 참고",["#f1"]],
+ ["exp",3,"산성 용액 속 달걀껍데기 질량 변화(해양 산성화 모형)","화학·생명과학","1~2주","대표 탐구 ②. 화학 세특 직접 후속",["#f2"]],
+ ["data",3,"고수온 특보 지속일수와 양식 피해 비교","지구과학·대수","2주","대표 탐구 ③. 공공데이터만으로 가능",["#f3"]],
+ ["data",2,"바다 수온과 낚시 대상 어종(감성돔·볼락 등)의 출현 시기","생명과학·지구과학","2주","국립해양조사원 월평균 수온 + KOSIS 어종별 어획량을 같은 지역·연도로 맞춰 엑셀 그래프로 비교. 어획량은 날씨·조업 횟수·금어기 영향도 받으므로 '수온 때문'이라고 단정하지 않기."],
+ ["exp",2,"소금물 농도에 따른 감자 조직 질량 변화(삼투)","생명과학·화학","1일+정리","소금 0·1·2·3.5% 용액에 같은 크기 감자를 60분 담근 뒤 질량 변화율 계산(3회 반복). 이어서 '물고기는 바다·민물에서 염분을 어떻게 조절할까?' 조사. 감자 결과를 물고기 생존으로 바로 확대하지 않기. 칼 사용 주의."],
+ ["exp",2,"기포기 유무에 따른 수조 용존산소 회복","화학·과학탐구실험","1주","수족관용 산소 테스트 키트로 생물이 없는 물에서 기포기 켬/끔 조건의 시간별 산소량 비교. 과학탐구실험 '수온·용존산소' 후속."],
+ ["exp",2,"기존 어항의 정상 관리 과정에서 수질 변화 관찰","생명과학·화학","2~3주","평소 물갈이 주기를 변경하지 않고 시험지로 주 2회 측정. 생물이 있는 어항에 의도적 스트레스를 주지 않기. 수질 관리가 물고기 질병 예방과 어떻게 연결되는지 정리."],
+ ["exp",1,"천일염과 정제염 속 보이는 입자 수 비교","통합과학·화학","1주","같은 양을 녹여 커피 필터로 거른 뒤 휴대폰 확대 사진으로 입자 수 세기. 1학년 미세플라스틱 활동 후속. '입자 = 미세플라스틱'이라고 단정하지 않기."],
+ ["exp",1,"소금 농도에 따른 효모 발효 기체량(풍선법)","생명과학","1주","소금으로 수산물을 보존하는 원리와 연결."],
+ ["exp",1,"바닷물 염분과 밀도의 관계","화학·지구과학","1주","소금물 농도별 같은 부피의 질량 측정 → 밀도 그래프. 해수 순환 개념과 연결."],
+ ["data",2,"적조 발생 시기와 수온·일사량 비교","생명과학·지구과학","2주","국립수산과학원 적조 정보 + 기상 자료. 식물성 플랑크톤과 먹이사슬 연결."],
+ ["data",1,"계절별 수산물 생산량 변화","수학·생명과학","2주","KOSIS 통계로 월별 생산량 그래프. 확률과 통계·대수 개념 활용."],
+ ["read",2,"수산질병관리사는 무엇을 하는가 — 수의사·연구원과 비교","진로·생명과학","1~2주","공공기관 자료와 학과 안내로 역할·면허·진로 비교표 만들기. 진로 구체화에 가장 직접적."],
+ ["read",1,"양식장 항생제 사용과 내성 문제 — 기사 3개 비교","생명과학·윤리","1주","같은 사건을 다르게 보는 관점 비교. '인간과 철학' 세특과 연결."],
+ ["read",1,"영어 기사로 읽는 어류 질병·스마트 양식 사례","영어·생명과학","4주(주 1편)","짧은 영어 기사를 주 1편 요약. 영어 보완과 전공 탐색을 동시에."],
+ ["read",1,"폐낚싯줄이 해양생물에 주는 영향 / 친구들의 수산물 소비 인식 설문","환경·사회","1~2주","문헌·사진 조사 또는 익명 설문(동의 받기, 개인정보 수집 안 하기)."]];
+function drawInq(f){
+  var list=INQ.filter(function(q){return f==="all"||q[0]===f});
+  $("#inqlist").innerHTML=list.map(function(q){var tp={exp:"실험",data:"공공데이터",read:"문헌·설문"}[q[0]];return '<div class="inq"><div class="meta"><span class="tag t-sea">'+tp+'</span><span class="tag t-ink">'+q[4]+'</span><span class="star" aria-label="추천도 '+q[1]+'">'+"★★★".slice(0,q[1])+'<span style="color:#D6CBB4">'+"★★★".slice(0,3-q[1])+'</span></span></div><h4>'+q[2]+'</h4><div class="small mute">'+q[3]+'</div><details><summary>방법 보기</summary><p>'+q[5]+(q[6]?' <a href="'+q[6][0]+'">상세 안내로 이동 ↓</a>':'')+'</p></details></div>'}).join("");
+  $$("#inqfilter button")[0].textContent="전체 "+INQ.length;
+}
+drawInq("all");
+$$("#inqfilter button").forEach(function(b){b.addEventListener("click",function(){$$("#inqfilter button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");drawInq(b.getAttribute("data-f"))})});
+
+/* ===== SHRIMP CALC ===== */
+(function(){
+  var conc=[0,1,2,3,4,5];var t=$("#shrimpT");
+  conc.forEach(function(c){var tr=document.createElement("tr");tr.innerHTML='<td><b>'+c+'%</b></td>'+[0,1,2].map(function(k){return '<td><input type="number" min="0" inputmode="numeric" aria-label="'+c+'% '+(k+1)+'회" data-c="'+c+'"></td>'}).join("")+'<td class="avg">—</td>';t.appendChild(tr)});
+  function upd(){var avgs=[];$$("tr",t).slice(1).forEach(function(tr,i){var v=$$("input",tr).map(function(x){return x.value===""?null:+x.value}).filter(function(x){return x!==null&&Number.isInteger(x)&&x>=0});var a=v.length?v.reduce(function(p,q){return p+q},0)/v.length:null;$(".avg",tr).textContent=a===null?"—":a.toFixed(1);avgs.push(a)});
+    var mx=Math.max.apply(null,avgs.map(function(a){return a||0}));var W=420,H=160,L=30,B=26;var bw=(W-L)/6-14;var s="";
+    if(mx<=0){$("#shrimpChart").innerHTML='<p class="small mute" style="margin-top:6px">숫자를 입력하면 막대그래프가 나타납니다.</p>';return}
+    avgs.forEach(function(a,i){var x=L+i*((W-L)/6);var h=a?(a/mx)*(H-B-20):0;s+='<rect x="'+x+'" y="'+(H-B-h)+'" width="'+bw+'" height="'+h+'" fill="'+(a===mx?C.buoy:C.sea)+'"/><text x="'+(x+bw/2)+'" y="'+(H-8)+'" text-anchor="middle" font-size="12">'+conc[i]+'%</text>'+(a!==null?'<text x="'+(x+bw/2)+'" y="'+(H-B-h-4)+'" text-anchor="middle" font-size="12" font-weight="800">'+a.toFixed(1)+'</text>':'')});
+    $("#shrimpChart").innerHTML=svg(W,H,s,"농도별 평균 부화 수")}
+  t.addEventListener("input",upd);upd();
+})();
+function egg(){var a=parseFloat($("#eg0").value),b=parseFloat($("#eg1").value);$("#egOut").textContent=(a>0&&Number.isFinite(b)&&b>=0)?((a-b)/a*100).toFixed(1)+" %":"— %"}
+$("#eg0").addEventListener("input",egg);$("#eg1").addEventListener("input",egg);
+
+/* ===== METHOD CHART ===== */
+(function(){
+  var W=420,H=110;var s='<text x="0" y="14" font-size="12.5" font-weight="700" fill="#6B7A86">지금 (학생 응답)</text><rect x="0" y="20" width="420" height="26" fill="#3B5264"/><text x="10" y="38" font-size="13" font-weight="800" fill="#fff">개념 정리 중심</text>';
+  s+='<text x="0" y="68" font-size="12.5" font-weight="700" fill="#6B7A86">권장 비율</text>';
+  var p=[["개념 30%",.3,C.sea],["문제 40%",.4,C.kelp],["오답 30%",.3,C.buoy]];var x=0;
+  p.forEach(function(q){var w=420*q[1];s+='<rect x="'+x+'" y="74" width="'+w+'" height="26" fill="'+q[2]+'"/><text x="'+(x+8)+'" y="92" font-size="13" font-weight="800" fill="#fff">'+q[0]+'</text>';x+=w});
+  $("#method").innerHTML=svg(W,H,s,"공부 방법 비율");
+})();
+
+/* ===== ALLOC ===== */
+var AL=[["영어",60,C.buoy],["수학",50,C.sea],["국어",30,C.amber],["과학",30,C.kelp],["통합사회",10,C.ink2]];var AL0=AL.map(function(a){return a[1]});
+function drawAlloc(){
+  $("#alloc").innerHTML=AL.map(function(a,i){return '<div class="arow"><span>'+a[0]+'</span><input type="range" min="0" max="120" step="5" value="'+a[1]+'" data-i="'+i+'" aria-label="'+a[0]+' 시간"><span>'+a[1]+'분</span></div>'}).join("");
+  $$("#alloc input").forEach(function(r){r.addEventListener("input",function(){AL[+r.getAttribute("data-i")][1]=+r.value;r.nextElementSibling.textContent=r.value+"분";drawStack()})});drawStack();
+}
+function drawStack(){var tot=AL.reduce(function(p,a){return p+a[1]},0);
+  $("#stack").innerHTML=AL.map(function(a){return '<div style="flex-basis:'+(tot?a[1]/tot*100:0)+'%;background:'+a[2]+'">'+(a[1]>=20?a[0]:"")+'</div>'}).join("");
+  var h=Math.floor(tot/60),m=tot%60;var msg="총 "+h+"시간 "+m+"분";
+  msg+=tot===180?" · 3시간 목표와 일치 ✓":(tot>180?" · 목표보다 "+(tot-180)+"분 많아요 (무리하지 않기)":" · 목표보다 "+(180-tot)+"분 적어요");
+  var e=AL[0][1];if(e<45)msg+=" · 영어는 45분 이상을 권장해요";
+  $("#allocMsg").textContent=msg;$("#allocMsg").style.color=tot===180?C.kelp:C.buoy}
+$("#allocReset").addEventListener("click",function(){AL.forEach(function(a,i){a[1]=AL0[i]});drawAlloc()});
+drawAlloc();
+
+/* ===== CHECKLIST ===== */
+var CK=["1지망 부경대 학과명(수산생명의학과/수산생명과학부) 확정하기","6월·9월 학평 실제 성적표와 탐구 과목명 확인하기","2학년 2학기 확정 성적 확인하기","3학년 선택과목 목록 확인하기","영어 단어 하루 20개, 이번 주 5일 지키기","수학 오답 3문제 답 없이 다시 풀기","추천 탐구 중 하나 고르고 준비물 적기","수산생명의학과와 자원생물학·양식학의 차이 찾아보기","경상국립대 해양식품생명의학부 전공배정 기준 찾아보기"];
+var store={};try{store=JSON.parse(localStorage.getItem("daehan_chk")||"{}")}catch(e){store={}}
+function drawChk(){
+  $("#check").innerHTML=CK.map(function(c,i){return '<label class="'+(store[i]?"done":"")+'"><input type="checkbox" data-i="'+i+'" '+(store[i]?"checked":"")+'>'+c+'</label>'}).join("");
+  var n=CK.filter(function(c,i){return store[i]}).length;$("#chkCount").textContent=n+"/"+CK.length;$("#chkBar").style.width=(n/CK.length*100)+"%";
+  $$("#check input").forEach(function(x){x.addEventListener("change",function(){store[+x.getAttribute("data-i")]=x.checked;try{localStorage.setItem("daehan_chk",JSON.stringify(store))}catch(e){}drawChk();if(x.checked)toast("좋아요! 한 칸 전진 ⚓")})});
+}
+drawChk();
+$("#copyChk").addEventListener("click",function(){var t="[대한이 이번 주 점검표]\n"+CK.map(function(c,i){return (store[i]?"☑ ":"☐ ")+c}).join("\n");
+  function fb(){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("복사했어요")}catch(e){toast("복사하지 못했어요")}document.body.removeChild(ta)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){toast("복사했어요")},fb)}else fb()});
+
+var prevFilter="all",prevInq="all";window.addEventListener("beforeprint",function(){var cf=$("#casefilter button.on"),iq=$("#inqfilter button.on");prevFilter=cf?cf.dataset.f:"all";prevInq=iq?iq.dataset.f:"all";drawCases("all");drawInq("all");$$("details").forEach(function(d){d.open=true});});window.addEventListener("afterprint",function(){drawCases(prevFilter);drawInq(prevInq)});
+})();
+</script>
+</body>
+</html>
